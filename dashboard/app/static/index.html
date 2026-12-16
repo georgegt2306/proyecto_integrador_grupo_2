@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EILU 2019 · El sueldo, en perspectiva</title>
+<meta name="description" content="Qué variables se relacionan más con el sueldo de los titulados universitarios (INE, EILU 2019).">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#vista">Saltar al contenido</a>
+<header class="top">
+  <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i></span><div><b>EILU</b><small>observatorio salarial</small></div></div>
+  <nav id="tabs" aria-label="Secciones">
+    <button data-v="analisis" class="on">Análisis</button>
+    <!-- <button data-v="pesa">Qué pesa más</button> (oculta por ahora; la vista sigue en app.js) -->
+    <button data-v="universo">Universo analizado</button>
+  </nav>
+  <div class="seg" id="colsel" role="group" aria-label="Colectivo">
+    <button data-c="graduados" class="on">Graduados</button><button data-c="masteres">Másteres</button>
+  </div>
+</header>
+<div class="shell">
+  <aside id="panel" class="panel" aria-label="Filtros">
+    <div class="ph"><h2>Define el perfil</h2><button id="reset" class="link" type="button">Restablecer</button></div>
+    <div id="filtros"></div>
+    <p class="note">EILU 2019 · asociaciones, no causas.</p>
+  </aside>
+  <main id="main">
+    <div class="hero"><h1 id="titulo"></h1><p id="sub" class="lead"></p></div>
+    <div id="chips" class="chips" aria-live="polite"></div>
+    <section id="vista" tabindex="-1"></section>
+  </main>
+</div>
+<footer class="pie"><blockquote>«Si torturas los datos el tiempo suficiente, confesarán cualquier cosa.»</blockquote><p class="firma">Hecho por Grupo 2</p></footer>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>

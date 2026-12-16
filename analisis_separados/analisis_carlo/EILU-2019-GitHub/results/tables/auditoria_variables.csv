@@ -1,0 +1,591 @@
+variable,descripcion,tipo_INE,diccionario,blancos,NA_literal,NS_NC,no_aplicable_codificado,codigos_no_documentados,ejemplos_no_documentados,nulos_total,pct_nulos,nivel
+IDENT,Nº de identificación de la persona,N,,0,0,0,0,0,,0,0.0,Grado
+SEXO,Sexo,A,TSEXO,0,0,0,0,0,,0,0.0,Grado
+EDAD,Grupo de edad (a 31-dic-2019),A,TEDAD,0,0,0,0,0,,0,0.0,Grado
+NACIO,Nacionalidad,A,TNACIO,0,0,0,0,0,,0,0.0,Grado
+NACIO1,País de nacionalidad 1 ,A,TNACIOP,30959,0,55,0,0,,31014,97.9874253578086,Grado
+NACIO2,País de nacionalidad 2,A,TNACIOP,31637,0,0,0,0,,31637,99.95576759028151,Grado
+PAIS_NACI,País de nacimiento,A,TNACIP,0,0,0,0,0,,0,0.0,Grado
+TITU,Titulación,A,TTITULA,0,0,0,0,0,,0,0.0,Grado
+RAMA,Rama de conocimiento de la titulación,A,TRAMA,0,0,0,0,0,,0,0.0,Grado
+AMBITO,Ámbito de estudio,A,TAMBITO,0,0,0,0,0,,0,0.0,Grado
+T_UNIV,Tipo de Universidad,A,TTPUNIV,0,0,0,0,0,,0,0.0,Grado
+DISCA,Tiene discapacidad reconocida superior al 33%,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+PROXY,Tipo de entrevista (directa o proxy),A,TPROXY,0,0,0,0,0,,0,0.0,Grado
+LUG_RES_PAIS,País de residencia actual,A,T1PAIS,0,0,0,0,0,,0,0.0,Grado
+PAIS_NAC_PADRE,País de nacimiento del padre,A,TNACIP,0,0,213,0,0,,213,0.6729645192884901,Grado
+ESTUDIOS_PADRE,Nivel de formación máximo alcanzado por el padre,A,TNFORMA,0,0,2200,0,0,,2200,6.950807241477362,Grado
+PAIS_NAC_MADRE,País de nacimiento de la madre,A,TNACIP,0,0,391,0,0,,391,1.2353480142807496,Grado
+ESTUDIOS_MADRE,Nivel de formación máximo alcanzado por la madre,A,TNFORMA,0,0,1467,0,0,,1467,4.634924646930587,Grado
+EST_B1,Disfrutó de alguna beca durante sus estudios,A,T2SINO,0,0,26,0,0,,26,0.08214590376291428,Grado
+EST_B2_1,Disfrutó de alguna beca: Beca general para el estudio,A,T2SINO,16892,0,142,0,0,,17034,53.818204796057,Grado
+EST_B2_2,Disfrutó de alguna beca: Premio o beca de excelencia,A,T2SINO,16892,0,142,0,0,,17034,53.818204796057,Grado
+EST_B2_3,Disfrutó de alguna beca: Beca de colaboración en la Universidad,A,T2SINO,16892,0,142,0,0,,17034,53.818204796057,Grado
+EST_B2_4,"Disfrutó de alguna beca: Beca de prácticas externas, para prestar un servicio o desempeñar un trabajo fuera de la Universidad",A,T2SINO,16892,0,142,0,0,,17034,53.818204796057,Grado
+EST_B2_5,Disfrutó de alguna beca: Beca para realizar estudios fuera de España (incluidas becas complemento a programas Erasmus),A,T2SINO,16892,0,142,0,0,,17034,53.818204796057,Grado
+EST_M1,Realizó parte de sus estudios en el extranjero,A,T2SINO,0,0,20,0,0,,20,0.06318915674070329,Grado
+EST_M2,Programa o beca de movilidad,A,T2ESTM,28307,0,1,0,0,,28308,89.43793245079145,Grado
+EST_M3,País de destino,A,T2PAIS,26360,0,28,0,0,,26388,83.37177340368392,Grado
+EST_M4,Meses en el extranjero,A,T4ESTM,26360,0,45,0,0,,26405,83.42548418691352,Grado
+EST_MES,Realizó parte de sus estudios en otra universidad española,A,T2SINO,0,0,22,0,0,,22,0.06950807241477362,Grado
+EST_B8,Motivo principal por el que ha realizado sus estudios,A,TMOTEST,0,0,115,0,0,,115,0.36333765125904394,Grado
+SAT1,Si tuviese que empezar volvería a cursar estudios universitarios,A,T2SINO,0,0,496,0,0,,496,1.5670910871694417,Grado
+SAT2,Si tuviese que empezar volvería a estudiar la misma titulación,A,T2SINO,4497,0,114,0,0,,4611,14.568260086569145,Grado
+EST_B11_1,Otros estudios: Grado / Diplomatura / Licenciatura o equivalente,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B11_2,Otros estudios: Máster universitario,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B11_3,Otros estudios: Doctorado universitario,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B11_4,"Otros estudios: Estudios artísticos superiores (artes plásticas, diseño, música y danza, arte dramático o conservación y restauración de bienes culturales)",A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B11_5,"Otros estudios: Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B11_6,"Otros estudios: Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B11_7,No ha completado ninguno de los estudios anteriores,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B12,Nº de otros estudios: Grado / Diplomatura / Licenciatura o equivalente,A,TNUMEST,24229,0,0,0,0,,24229,76.55050393352501,Grado
+EST_B13_AMB1,Ámbito de estudio 1 Grado / Diplomatura / Licenciatura o equivalente,A,TAMBITO,24229,0,81,0,0,,24310,76.80642001832484,Grado
+EST_B14_1,Momento en que se terminó 1 Grado / Diplomatura / Licenciatura o equivalente,A,TESTMMN,24229,0,9,0,0,,24238,76.57893905405832,Grado
+EST_B15_1,Donde se cursó 1 Grado / Diplomatura / Licenciatura o equivalente,A,TESTEXT,24229,0,13,0,0,,24242,76.59157688540647,Grado
+EST_B13_AMB2,Ámbito de estudio 2 Grado / Diplomatura / Licenciatura o equivalente,A,TAMBITO,30690,0,11,0,0,,30701,96.9985150548166,Grado
+EST_B14_2,Momento en que se terminó 2 Grado / Diplomatura / Licenciatura o equivalente,A,TESTMMN,30690,0,1,0,0,,30691,96.96692047644623,Grado
+EST_B15_2,Donde se cursó 2 Grado / Diplomatura / Licenciatura o equivalente,A,TESTEXT,30690,0,1,0,0,,30691,96.96692047644623,Grado
+EST_B13_AMB3,Ámbito de estudio 3 Grado / Diplomatura / Licenciatura o equivalente,A,TAMBITO,31487,0,2,0,0,,31489,99.4881678304003,Grado
+EST_B14_3,Momento en que se terminó 3 Grado / Diplomatura / Licenciatura o equivalente,A,TESTMMN,31487,0,0,0,0,,31487,99.48184891472623,Grado
+EST_B15_3,Donde se cursó 3 Grado / Diplomatura / Licenciatura o equivalente,A,TESTEXT,31487,0,0,0,0,,31487,99.48184891472623,Grado
+EST_B16,Nº de otros estudios: Máster universitario,A,TNUMEST,16625,0,0,0,0,,16625,52.52598654070961,Grado
+EST_B17_M1,Rama de conocimiento 1 Máster universitario,A,TRAMA,16625,0,0,0,0,,16625,52.52598654070961,Grado
+EST_B18_1,Momento en que se terminó 1 Máster universitario,A,TESTMMN,16625,0,10,0,0,,16635,52.55758111907996,Grado
+EST_B19_1,Donde se cursó 1 Máster universitario,A,TESTEXT,16625,0,7,0,0,,16632,52.54810274556886,Grado
+EST_B17_M2,Rama de conocimiento 2 Máster universitario,A,TRAMA,28729,0,0,0,0,,28729,90.76806420018325,Grado
+EST_B18_2,Momento en que se terminó 2 Máster universitario,A,TESTMMN,28729,0,2,0,0,,28731,90.77438311585732,Grado
+EST_B19_2,Donde se cursó 2 Máster universitario,A,TESTEXT,28729,0,1,0,0,,28730,90.77122365802029,Grado
+EST_B17_M3,Rama de conocimiento 3 Máster universitario,A,TRAMA,31357,0,0,0,0,,31357,99.07111939591167,Grado
+EST_B18_3,Momento en que se terminó 3 Máster universitario,A,TESTMMN,31357,0,0,0,0,,31357,99.07111939591167,Grado
+EST_B19_3,Donde se cursó 3 Máster universitario,A,TESTEXT,31357,0,0,0,0,,31357,99.07111939591167,Grado
+EST_B21,Rama de conocimiento del Doctorado universitario más importante,A,TRAMA,31165,0,0,0,0,,31165,98.4645034912009,Grado
+EST_B22,Momento en que se terminó el Doctorado universitario más importante,A,TESTMMN,31165,0,0,0,0,,31165,98.4645034912009,Grado
+EST_B23,Donde se cursó el Doctorado universitario más importante,A,TESTEXT,31165,0,15,0,0,,31180,98.51189535875645,Grado
+EST_B24,"Nº de otros estudios: Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TNUMEST,27357,0,0,0,0,,27357,86.433288047771,Grado
+EST_B25_FA1,"Familia de estudio 1 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TFAMIGS,27357,0,66,0,0,,27423,86.64181226501533,Grado
+EST_B26_1,"Momento en que se terminó 1 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TESTMMN,27357,0,2,0,0,,27359,86.43960696344507,Grado
+EST_B27_1,"Donde se cursó 1 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TESTEXT,27357,0,1,0,0,,27358,86.43644750560804,Grado
+EST_B25_FA2,"Familia de estudio 2 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TFAMIGS,31359,0,2,0,0,,31361,99.08375722725981,Grado
+EST_B26_2,"Momento en que se terminó 2 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TESTMMN,31359,0,0,0,0,,31359,99.07743831158572,Grado
+EST_B27_2,"Donde se cursó 2 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TESTEXT,31359,0,0,0,0,,31359,99.07743831158572,Grado
+EST_B25_FA3,"Familia de estudio 3 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TFAMIGS,31624,0,1,0,0,,31625,99.9178540962371,Grado
+EST_B26_3,"Momento en que se terminó 3 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TESTMMN,31624,0,0,0,0,,31624,99.91469463840005,Grado
+EST_B27_3,"Donde se cursó 3 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TESTEXT,31624,0,0,0,0,,31624,99.91469463840005,Grado
+EST_B28,"Nº de otros estudios: Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TNUMEST,30596,0,0,0,0,,30596,96.6667719819279,Grado
+EST_B29_FA1,"Familia de estudio 1 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TFAMIGM,30596,0,7,0,0,,30603,96.68888818678715,Grado
+EST_B30_1,"Momento en que se terminó 1 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TESTMMN,30596,0,2,0,0,,30598,96.67309089760198,Grado
+EST_B31_1,"Donde se cursó 1 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TESTEXT,30596,0,1,0,0,,30597,96.66993143976494,Grado
+EST_B29_FA2,"Familia de estudio 2 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TFAMIGM,31571,0,0,0,0,,31571,99.7472433730372,Grado
+EST_B30_2,"Momento en que se terminó 2 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TESTMMN,31571,0,0,0,0,,31571,99.7472433730372,Grado
+EST_B31_2,"Donde se cursó 2 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TESTEXT,31571,0,1,0,0,,31572,99.75040283087422,Grado
+EST_B29_FA3,"Familia de estudio 3 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TFAMIGM,31645,0,0,0,0,,31645,99.98104325297778,Grado
+EST_B30_3,"Momento en que se terminó 3 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TESTMMN,31645,0,0,0,0,,31645,99.98104325297778,Grado
+EST_B31_3,"Donde se cursó 3 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TESTEXT,31645,0,0,0,0,,31645,99.98104325297778,Grado
+EST2_SA,"Ha realizado o está realizando alguna formación sanitaria especializada (MIR, EIR, FIR, PIR, BIR, RFIR, QIR...etc)",A,TESTSNT,27209,0,6,0,0,,27215,85.984645034912,Grado
+EST2_NC,Estudios en curso,A,TESTCRS,0,0,618,0,0,,618,1.9525449432877318,Grado
+IDI_MT1,Idioma materno 1,A,Tidioma,0,0,0,0,0,,0,0.0,Grado
+IDI_MT2,Idioma materno 2,A,Tidioma,22981,0,0,0,0,,22981,72.60750055290512,Grado
+IDIOMAS,Nº de idiomas que habla (sin contar los maternos),A,TNUMIDI,0,0,271,0,0,,271,0.8562130738365297,Grado
+IDIOMA1,Idioma 1,A,Tidioma,1683,0,444,0,0,,2127,6.7201668193737945,Grado
+NIV_ID1,Nivel del idioma 1,A,TNivIdi,2127,0,236,0,0,,2363,7.465798868914095,Grado
+ACREIDI1,Tiene acreditación oficial para idioma 1,A,T2SINO,2127,0,90,0,0,,2217,7.00451802470696,Grado
+TIPOACREIDI1,Nivel máximo acreditación para idioma 1,A,TIPACRE,14567,0,320,0,0,,14887,47.034848819942496,Grado
+IDIOMA2,Idioma 2,A,Tidioma,17940,0,104,0,0,,18044,57.00925721146252,Grado
+NIV_ID2,Nivel del idioma 2,A,TNivIdi,18044,0,87,0,0,,18131,57.28413004328458,Grado
+ACREIDI2,Tiene acreditación oficial para idioma 2,A,T2SINO,18044,0,79,0,0,,18123,57.25885438058829,Grado
+TIPOACREIDI2,Nivel máximo acreditación para idioma 2,A,TIPACRE,26279,0,131,0,0,,26410,83.44128147609871,Grado
+IDIOMA3,Idioma 3,A,Tidioma,28210,0,18,0,0,,28228,89.18517582382863,Grado
+NIV_ID3,Nivel del idioma 3,A,TNivIdi,28228,0,27,0,0,,28255,89.27048118542858,Grado
+ACREIDI3,Tiene acreditación oficial para idioma 3,A,T2SINO,28228,0,36,0,0,,28264,89.2989163059619,Grado
+TIPOACREIDI3,Nivel máximo acreditación para idioma 3,A,TIPACRE,30465,0,25,0,0,,30490,96.33186945120218,Grado
+IDIOMA4,Idioma 4,A,Tidioma,30903,0,6,0,0,,30909,97.6556822849199,Grado
+NIV_ID4,Nivel del idioma 4,A,TNivIdi,30909,0,7,0,0,,30916,97.67779848977915,Grado
+ACREIDI4,Tiene acreditación oficial para idioma 4,A,T2SINO,30909,0,12,0,0,,30921,97.69359577896432,Grado
+TIPOACREIDI4,Nivel máximo acreditación para idioma 4,A,TIPACRE,31402,0,6,0,0,,31408,99.23225174560045,Grado
+TITIDI,Tiene título de la Escuela Oficial de Idiomas,A,T2SINO,13066,0,25,0,0,,13091,41.36046254462734,Grado
+TIC,Capacidad para usar el ordenador u otros dispositivos informáticos,A,TTIC,0,0,49,0,0,,49,0.15481343401472308,Grado
+EST_B38_1,Ha realizado cursos conducentes a Certificado de Profesionalidad Nivel 1,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B39_1,Le ha sido útil para el trabajo los cursos conducentes a Certificado de Profesionalidad Nivel 1,A,T2SINO,30546,0,4,0,0,,30550,96.52143692142428,Grado
+EST_B38_2,Ha realizado cursos conducentes a Certificado de Profesionalidad Nivel 2,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B39_2,Le ha sido útil para el trabajo los cursos conducentes a Certificado de Profesionalidad Nivel 2,A,T2SINO,31034,0,5,0,0,,31039,98.06641180373448,Grado
+EST_B38_3,Ha realizado cursos conducentes a Certificado de Profesionalidad Nivel 3,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B39_3,Le ha sido útil para el trabajo los cursos conducentes a Certificado de Profesionalidad Nivel 3,A,T2SINO,30633,0,12,0,0,,30645,96.82158541594262,Grado
+EST_B38_4,Ha realizado otros cursos de Formación Ocupacional de los Servicios Públicos de Empleo,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B39_4,Le ha sido útil para el trabajo los otros cursos de Formación Ocupacional de los Servicios Públicos de Empleo,A,T2SINO,28130,0,24,0,0,,28154,88.95137594388804,Grado
+EST_B38_5,Ha realizado cursos de idiomas,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B39_5,Le ha sido útil para el trabajo los cursos de idiomas,A,T2SINO,16986,0,49,0,0,,17035,53.82136425389403,Grado
+EST_B38_6,Ha realizado cursos de informática,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B39_6,Le ha sido útil para el trabajo los cursos de informática,A,T2SINO,24668,0,40,0,0,,24708,78.06388423746485,Grado
+EST_B38_7,Ha realizado otros estudios no reglados,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+EST_B39_7,Le ha sido útil para el trabajo los otros estudios no reglados,A,T2SINO,17748,0,262,0,0,,18010,56.90183564500332,Grado
+MOV_IN,Movilidad a otra provincia dentro de España tras finalizar los estudios,A,T2SINO,21,0,36,0,0,,57,0.18008909671100437,Grado
+MOVRAZ1,Razón del cambio de provincia: haber encontrado un trabajo,A,T2SINO,22352,0,57,0,0,,22409,70.800290670121,Grado
+MOVRAZ2,Razón del cambio de provincia: buscar empleo u otros motivos económicos,A,T2SINO,22352,0,57,0,0,,22409,70.800290670121,Grado
+MOVRAZ3,Razón del cambio de provincia: factores académicos: continuar estudiando o investigando,A,T2SINO,22352,0,57,0,0,,22409,70.800290670121,Grado
+MOVRAZ4,Razón del cambio de provincia: factores personales o familiares,A,T2SINO,22352,0,57,0,0,,22409,70.800290670121,Grado
+MOVRAZ5,Razón del cambio de provincia: otros motivos ,A,T2SINO,22352,0,57,0,0,,22409,70.800290670121,Grado
+MVFUERA,Ha vivido fuera de España desde que se ha titulado / Ha vivido en otro país distinto del que reside actualmente/ Ha vivido en otro país distinto del que era su residencia antes de comenzar sus estudios,A,T2SINO,0,0,37,0,0,,37,0.1168999399703011,Grado
+MOVPAI1,País o región 1,A,TPAIMOV,26095,0,19,0,0,,26114,82.5060819563363,Grado
+MOVPAI2,País o región 2,A,TPAIMOV,26095,0,19,0,0,,26114,82.5060819563363,Grado
+MOVPAI3,País o región 3,A,TPAIMOV,26095,0,19,0,0,,26114,82.5060819563363,Grado
+MOVRA21,Razón de irse a vivir fuera de España: haber encontrado un trabajo,A,T2SINO,24999,0,17,0,0,,25016,79.03699725127169,Grado
+MOVRA22,Razón de irse a vivir fuera de España: buscar empleo u otros motivos económicos,A,T2SINO,24999,0,17,0,0,,25016,79.03699725127169,Grado
+MOVRA23,Razón de irse a vivir fuera de España: factores académicos: continuar estudiando o investigando,A,T2SINO,24999,0,17,0,0,,25016,79.03699725127169,Grado
+MOVRA24,Razón de irse a vivir fuera de España: factores personales o familiares,A,T2SINO,24999,0,17,0,0,,25016,79.03699725127169,Grado
+MOVRA25,Razón de irse a vivir fuera de España: factores administrativos (finalización de permiso de residencia o visado...),A,T2SINO,24999,0,17,0,0,,25016,79.03699725127169,Grado
+MOVRA26,Razón de irse a vivir fuera de España: otros motivos ,A,T2SINO,24999,0,17,0,0,,25016,79.03699725127169,Grado
+MOV_C7,Se ha planteado vivir fuera de España,A,TVIVIRF,1769,0,1640,0,0,,3409,10.770591766452876,Grado
+MOV_C8_1,Razón de plantearse vivir fuera de España: haber encontrado un trabajo,A,T2SINO,26253,0,4,0,0,,26257,82.95788442703233,Grado
+MOV_C8_2,Razón de plantearse vivir fuera de España: buscar empleo u otros motivos económicos,A,T2SINO,26253,0,4,0,0,,26257,82.95788442703233,Grado
+MOV_C8_3,Razón de plantearse vivir fuera de España: factores académicos: continuar estudiando o investigando,A,T2SINO,26253,0,4,0,0,,26257,82.95788442703233,Grado
+MOV_C8_4,Razón de plantearse vivir fuera de España: factores personales o familiares,A,T2SINO,26253,0,4,0,0,,26257,82.95788442703233,Grado
+MOV_C8_5,Razón de plantearse vivir fuera de España: factores administrativos (finalización de permiso de residencia o visado...),A,T2SINO,26253,0,4,0,0,,26257,82.95788442703233,Grado
+MOV_C8_6,Razón de plantearse vivir fuera de España: otros motivos ,A,T2SINO,26253,0,4,0,0,,26257,82.95788442703233,Grado
+MOV_C9,País o región a la que se trasladaría o se va a trasladar,A,TPAIMOV,26253,0,1091,0,0,,27344,86.39221509588954,Grado
+RETORNO,Tiene previsto volver a vivir en España,A,T2SINO,29418,0,59,0,0,,29477,93.13133866228556,Grado
+TRBPRN1,Situación laboral actual,A,T1TRBPN,0,0,0,0,0,,0,0.0,Grado
+TRBPRN2,Situación de inactividad,A,T2TRBPN,29562,0,57,0,0,,29619,93.57998167514454,Grado
+TRINAC_D4,Inactivo: Ha buscado empleo alguna vez desde que se tituló,A,T2SINO,29562,0,6,0,0,,29568,93.41884932545575,Grado
+TRINAC_D5,Inactivo: Momento en el que empezó a buscar trabajo,A,T1MOBUT,30024,0,4,0,0,,30028,94.87219993049193,Grado
+TRINAC_D6,Inactivo: Tiempo que ha estado buscando trabajo,A,T1TIEMP,30024,0,59,0,0,,30083,95.04597011152886,Grado
+TRPARA_D5,En desempleo: Momento en el que empezó a buscar trabajo,A,T1MOBUT,29213,0,44,0,0,,29257,92.43625793813781,Grado
+TRPARA_D6,En desempleo: Tiempo que ha estado buscando trabajo,A,T1TIEMP,29213,0,85,0,0,,29298,92.56579570945625,Grado
+TRPARA_D7_1,"En desempleo: Búsqueda de empleo: a través de ofertas de trabajo en el periódico,  internet…",A,T2SINO,29213,0,32,0,0,,29245,92.3983444440934,Grado
+TRPARA_D7_2,En desempleo: Búsqueda de empleo: a través de los servicios públicos de empleo,A,T2SINO,29213,0,32,0,0,,29245,92.3983444440934,Grado
+TRPARA_D7_3,"En desempleo: Búsqueda de empleo: a través de los servicios de empleo de la universidad (bolsa de trabajo, asociaciones de exalumnos, ...)",A,T2SINO,29213,0,32,0,0,,29245,92.3983444440934,Grado
+TRPARA_D7_4,En desempleo: Búsqueda de empleo: a través de empresas de trabajo temporal,A,T2SINO,29213,0,32,0,0,,29245,92.3983444440934,Grado
+TRPARA_D7_5,En desempleo: Búsqueda de empleo: a través de una bolsa de empleo,A,T2SINO,29213,0,32,0,0,,29245,92.3983444440934,Grado
+TRPARA_D7_6,"En desempleo: Búsqueda de empleo: buscando ayuda entre profesionales conocidos del sector o contactos personales (familia, amigos)",A,T2SINO,29213,0,32,0,0,,29245,92.3983444440934,Grado
+TRPARA_D7_7,En desempleo: Búsqueda de empleo: contactando directamente con las empresas,A,T2SINO,29213,0,32,0,0,,29245,92.3983444440934,Grado
+TRPARA_D7_8,En desempleo: Búsqueda de empleo: esta preparando o preparó unas oposiciones,A,T2SINO,29213,0,32,0,0,,29245,92.3983444440934,Grado
+TRPARA_D7_9,En desempleo: Búsqueda de empleo: buscando equipamiento para establecer su propio negocio,A,T2SINO,29213,0,32,0,0,,29245,92.3983444440934,Grado
+TRPARA_D7_10,En desempleo: Búsqueda de empleo: otra forma,A,T2SINO,29213,0,32,0,0,,29245,92.3983444440934,Grado
+TRPARA_D8_1,En desempleo: Dificultades para encontrar empleo: carencias en la formación universitaria recibida,A,TIMPORT,29213,0,102,0,0,,29315,92.61950649268586,Grado
+TRPARA_D8_2,"En desempleo: Dificultades para encontrar empleo: actividades personales que impiden trabajar (seguir estudiando, familia, otras...)",A,TIMPORT,29213,0,98,0,0,,29311,92.60686866133771,Grado
+TRPARA_D8_3,En desempleo: Dificultades para encontrar empleo: falta de experiencia profesional ,A,TIMPORT,29213,0,76,0,0,,29289,92.53736058892295,Grado
+TRPARA_D8_4,"En desempleo: Dificultades para encontrar empleo: exigencia de tener un trabajo acorde con sus expectativas económicas, profesionales,... ",A,TIMPORT,29213,0,89,0,0,,29302,92.5784335408044,Grado
+TRPARA_D8_5,En desempleo: Dificultades para encontrar empleo: falta de conocimientos de idiomas,A,TIMPORT,29213,0,96,0,0,,29309,92.60054974566364,Grado
+TRPARA_D8_6,En desempleo: Dificultades para encontrar empleo: falta de conocimientos informáticos,A,TIMPORT,29213,0,107,0,0,,29320,92.63530378187103,Grado
+TRAC_D9,Actualmente trabaja en más de un empleo,A,T2SINO,4527,0,21,0,0,,4548,14.369214242835929,Grado
+LUG_TRAB_PAIS,País de trabajo actual,A,T1PAIS,4527,0,4,0,0,,4531,14.315503459606333,Grado
+SIT_PRO,Situación profesional actual,A,TStProf,4527,0,0,0,0,,4527,14.302865628258191,Grado
+JORNADA,Tipo de jornada de trabajo actual,A,TJornad,4527,0,0,0,0,,4527,14.302865628258191,Grado
+TRABOC,Ocupación que desempeña en el puesto de trabajo actual,A,TOcupac,4527,0,36,0,0,,4563,14.416606110391456,Grado
+TR_CNAE,Actividad principal del establecimiento o local donde trabaja actual,A,TCNAE,4527,0,197,0,0,,4724,14.925278822154118,Grado
+TR_TAM,Número de personas trabajando en la empresa donde trabaja actualmente,A,TTamano,4527,0,215,0,0,,4742,14.982149063220751,Grado
+TR_ANIO,Año en el que empezó a trabajar en este último empleo,A,TAnio,4527,0,107,0,0,,4634,14.640927616820953,Grado
+TR_SUELDO,Sueldo mensual neto actual,A,TSUELDO,4527,0,739,0,0,,5266,16.637704969827176,Grado
+TR_D19,Nivel de formación más apropiado para realizar el trabajo actual,A,TNivEst,4527,0,207,0,0,,4734,14.95687340052447,Grado
+TR_D20,Área de estudio más apropiada para el trabajo actual,A,TAreEst,4527,0,223,0,0,,4750,15.007424725917032,Grado
+TR_D21,Se hace uso en el trabajo actual de los conocimientos y habilidades adquiridos en estos estudios,A,T2SINO,4527,0,230,0,0,,4757,15.029540930776278,Grado
+TR_D22_1,Factores para conseguir trabajo: los conocimientos teóricos ,A,TFacTrb,7013,0,331,0,0,,7344,23.20305835518625,Grado
+TR_D22_2,Factores para conseguir trabajo: las habilidades prácticas,A,TFacTrb,7013,0,342,0,0,,7355,23.237812391393636,Grado
+TR_D22_3,Factores para conseguir trabajo: conocer idiomas ,A,TFacTrb,7013,0,414,0,0,,7427,23.46529335566017,Grado
+TR_D22_4,Factores para conseguir trabajo: la formación o el dominio de la informática y de las tecnologías de la información y la comunicación,A,TFacTrb,7013,0,374,0,0,,7387,23.338915042178762,Grado
+TR_D22_5,"Factores para conseguir trabajo: las competencias personales y sociales: personalidad, habilidades sociales, comunicación, capacidad de trabajar en grupo",A,TFacTrb,7013,0,358,0,0,,7371,23.2883637167862,Grado
+TR_D22_6,"Factores para conseguir trabajo: la capacidad de gestión, planificación y emprendimiento",A,TFacTrb,7013,0,383,0,0,,7396,23.36735016271208,Grado
+TR_D23,Ha intentado conseguir otro trabajo remunerado en las últimas cuatro semanas,A,T3SiNo,4527,0,67,0,0,,4594,14.514549303339546,Grado
+HL_E1,"Ha realizado prácticas en empresas, instituciones o similares",A,TPRAC,0,0,0,0,0,,0,0.0,Grado
+HL_E2,Meses de prácticas,A,T4ESTM,8403,0,347,0,0,,8750,27.645256074057688,Grado
+HL_E3,Ha tenido algún trabajo remunerado durante la realización de los estudios,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+HL_E5,Continuó en ese trabajo durante al menos 6 meses después de acabar estos estudios,A,T2SINO,17806,0,0,0,0,,17806,56.25730624624814,Grado
+HL_JOR,Tipo de jornada de ese trabajo,A,TJornad,17806,0,20,0,0,,17826,56.32049540298885,Grado
+HL_E7,Mejoraron las condiciones del trabajo en el que continuó después de acabar estos estudios,A,T2SINO,23204,0,64,0,0,,23268,73.51426495213421,Grado
+HL_E8,"Mientras tenía ese empleo, buscó un trabajo mejor",A,T2SINO,23204,0,216,0,0,,23420,73.99450254336357,Grado
+HA_TRAB,Ha tenido algún trabajo remunerado desde que finalizó los estudios,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+HATR_E11,Tiempo transcurrido desde que finalizó estos estudios hasta que empezó a trabajar,A,T2TIEMP,679,0,235,0,0,,914,2.8877444630501405,Grado
+HATR_E12,Momento en el que empezó a buscar trabajo,A,T2MOBUT,679,0,757,0,0,,1436,4.536981453982496,Grado
+HATR_BSQ1,"Búsqueda de empleo: a través de ofertas de trabajo en el periódico, internet,...",A,T2SINO,679,0,225,0,0,,904,2.856149884679789,Grado
+HATR_BSQ2,Búsqueda de empleo: a través de servicios de empleo públicos,A,T2SINO,679,0,225,0,0,,904,2.856149884679789,Grado
+HATR_BSQ3,"Búsqueda de empleo: a través de los servicios de empleo de la universidad (bolsa de trabajo, asociaciones de exalumnos, …)",A,T2SINO,679,0,225,0,0,,904,2.856149884679789,Grado
+HATR_BSQ4,Búsqueda de empleo: a través de empresas de trabajo temporal,A,T2SINO,679,0,225,0,0,,904,2.856149884679789,Grado
+HATR_BSQ5,Búsqueda de empleo: a través de una bolsa de empleo,A,T2SINO,679,0,225,0,0,,904,2.856149884679789,Grado
+HATR_BSQ6,"Búsqueda de empleo: contactó con el empleador por iniciativa propia o utilizó contactos personales (familia, amigos)",A,T2SINO,679,0,225,0,0,,904,2.856149884679789,Grado
+HATR_BSQ7,Búsqueda de empleo: el empleador se puso en contacto con él,A,T2SINO,679,0,225,0,0,,904,2.856149884679789,Grado
+HATR_BSQ8,Búsqueda de empleo: continuó con las prácticas en empresas/ instituciones que realizó durante la carrera,A,T2SINO,679,0,225,0,0,,904,2.856149884679789,Grado
+HATR_BSQ9,Búsqueda de empleo: preparó unas oposiciones,A,T2SINO,679,0,225,0,0,,904,2.856149884679789,Grado
+HATR_BSQ10,Búsqueda de empleo: montó su propio negocio,A,T2SINO,679,0,225,0,0,,904,2.856149884679789,Grado
+HATR_BSQ11,Búsqueda de empleo: de otra forma,A,T2SINO,679,0,225,0,0,,904,2.856149884679789,Grado
+P_CONTI,Continúa en su primer empleo,A,T2SINO,679,0,0,0,0,,679,2.145271871346877,Grado
+PR_PAIS,País en el que desempeñaba su primer empleo,A,T1PAIS,679,0,6,0,0,,685,2.164228618369088,Grado
+PR_OCU,Ocupación que desempeñaba en su primer puesto de trabajo,A,TOcupac,679,0,45,0,0,,724,2.287447474013459,Grado
+PR_SIT_PR,Situación profesional de su primer empleo,A,TStProf,679,0,0,0,0,,679,2.145271871346877,Grado
+PR_JOR,Tipo de jornada de trabajo de su primer empleo,A,TJornad,679,0,0,0,0,,679,2.145271871346877,Grado
+PR_NIVEL,Nivel de formación más apropiado para realizar su primer empleo,A,TNivEst,679,0,290,0,0,,969,3.0615146440870746,Grado
+PR_AREA,Área de estudio más apropiada para su primer empleo,A,TAreEst,679,0,263,0,0,,942,2.976209282487125,Grado
+PR_CONOC,Se hacía uso en su primer empleo de los conocimientos y habilidades adquiridos en estos estudios,A,T2SINO,679,0,457,0,0,,1136,3.5891441028719475,Grado
+PR_SUELDO,Sueldo mensual neto del primer trabajo o de su empleo actual en el momento en el que empezó,A,TSUELDO,679,0,1472,0,0,,2151,6.79599380746264,Grado
+HATR_TIEMP,Tiempo que ha estado trabajando desde que terminó los estudios,A,T3TIEMP,679,0,12,0,0,,691,2.183185365391299,Grado
+HATR_NUM,Número de empleadores distintos que ha tenido,A,TNmEmpl,679,0,17,0,0,,696,2.198982654576475,Grado
+HATR_E27,Cree que el título universitario le ha servido para encontrar trabajo,A,T2SINO,679,0,260,0,0,,939,2.96673090897602,Grado
+NOTRAB_BUS,Ha buscado empleo alguna vez,A,T2SINO,30972,0,1,0,0,,30973,97.85788758649015,Grado
+NOTRAB_BUSM,Momento en el que empezó a buscar trabajo,A,T1MOBUT,31253,0,5,0,0,,31258,98.75833307004518,Grado
+NOTRAB_BUST,Tiempo que lleva buscando trabajo,A,T1TIEMP,31253,0,17,0,0,,31270,98.79624656408961,Grado
+NOTRAB_BSQ1,"Búsqueda de empleo: a través de ofertas de trabajo en el periódico,  internet…",A,T2SINO,31253,0,7,0,0,,31260,98.76465198571925,Grado
+NOTRAB_BSQ2,Búsqueda de empleo: a través de los servicios públicos de empleo,A,T2SINO,31253,0,7,0,0,,31260,98.76465198571925,Grado
+NOTRAB_BSQ3,"Búsqueda de empleo: a través de los servicios de empleo de la universidad (bolsa de trabajo, asociaciones de exalumnos, ...)",A,T2SINO,31253,0,7,0,0,,31260,98.76465198571925,Grado
+NOTRAB_BSQ4,Búsqueda de empleo: a través de empresas de trabajo temporal,A,T2SINO,31253,0,7,0,0,,31260,98.76465198571925,Grado
+NOTRAB_BSQ5,Búsqueda de empleo: a través de una bolsa de empleo,A,T2SINO,31253,0,7,0,0,,31260,98.76465198571925,Grado
+NOTRAB_BSQ6,"Búsqueda de empleo: buscando ayuda entre profesionales conocidos del sector o contactos personales (familia, amigos)",A,T2SINO,31253,0,7,0,0,,31260,98.76465198571925,Grado
+NOTRAB_BSQ7,Búsqueda de empleo: contactando directamente con las empresas,A,T2SINO,31253,0,7,0,0,,31260,98.76465198571925,Grado
+NOTRAB_BSQ8,Búsqueda de empleo: esta preparando o preparó unas oposiciones,A,T2SINO,31253,0,7,0,0,,31260,98.76465198571925,Grado
+NOTRAB_BSQ9,Búsqueda de empleo: buscando equipamiento para establecer su propio negocio,A,T2SINO,31253,0,7,0,0,,31260,98.76465198571925,Grado
+NOTRAB_BSQ10,Búsqueda de empleo: otra forma,A,T2SINO,31253,0,7,0,0,,31260,98.76465198571925,Grado
+NOTRAB_DIF1,Dificultades para encontrar empleo: carencias en la formación universitaria recibida,A,TIMPORT,31253,0,22,0,0,,31275,98.81204385327477,Grado
+NOTRAB_DIF2,"Dificultades para encontrar empleo: actividades personales que impiden trabajar (seguir estudiando, familia, otras...)",A,TIMPORT,31253,0,18,0,0,,31271,98.79940602192664,Grado
+NOTRAB_DIF3,Dificultades para encontrar empleo: falta de experiencia profesional ,A,TIMPORT,31253,0,14,0,0,,31267,98.7867681905785,Grado
+NOTRAB_DIF4,"Dificultades para encontrar empleo: exigencia de tener un trabajo acorde con sus expectativas económicas, profesionales,... ",A,TIMPORT,31253,0,24,0,0,,31277,98.81836276894886,Grado
+NOTRAB_DIF5,Dificultades para encontrar empleo: falta de conocimientos de idiomas,A,TIMPORT,31253,0,22,0,0,,31275,98.81204385327477,Grado
+NOTRAB_DIF6,Dificultades para encontrar empleo: falta de conocimientos informáticos,A,TIMPORT,31253,0,25,0,0,,31278,98.82152222678589,Grado
+RECHA_TR,Ha rechazado algún trabajo por considerarlo poco adecuado desde que se ha titulado,A,T2SINO,0,0,43,0,0,,43,0.1358566869925121,Grado
+RECHA_M1,Motivo de rechazarlo: no le permitía continuar estudiando,A,T2SINO,15609,0,23,0,0,,15632,49.3886449085337,Grado
+RECHA_M2,Motivo de rechazarlo: el horario de trabajo era incompatible con obligaciones personales o familiares,A,T2SINO,15609,0,23,0,0,,15632,49.3886449085337,Grado
+RECHA_M3,Motivo de rechazarlo: aceptarlo implicaba cambiar de lugar de residencia,A,T2SINO,15609,0,23,0,0,,15632,49.3886449085337,Grado
+RECHA_M4,Motivo de rechazarlo: el trayecto entre el domicilio y el puesto de trabajo no estaba a una distancia razonable,A,T2SINO,15609,0,23,0,0,,15632,49.3886449085337,Grado
+RECHA_M5,Motivo de rechazarlo: consideraba que no estaba adecuadamente remunerado,A,T2SINO,15609,0,23,0,0,,15632,49.3886449085337,Grado
+RECHA_M6,Motivo de rechazarlo: el nivel del puesto de trabajo no estaba acorde con las habilidades y conocimientos,A,T2SINO,15609,0,23,0,0,,15632,49.3886449085337,Grado
+RECHA_M7,Motivo de rechazarlo: tenía otra oferta de trabajo / ya estaba trabajando,A,T2SINO,15609,0,23,0,0,,15632,49.3886449085337,Grado
+RECHA_M8,Motivo de rechazarlo: estaba preparando oposiciones,A,T2SINO,15609,0,23,0,0,,15632,49.3886449085337,Grado
+RECHA_M9,Motivo de rechazarlo: otros motivos,A,T2SINO,15609,0,23,0,0,,15632,49.3886449085337,Grado
+HO_F1,Estado civil,A,TESTCIV,0,0,120,0,0,,120,0.3791349404442198,Grado
+HO_PAREJ,Convive en pareja,A,T2SINO,0,0,184,0,0,,184,0.5813402420144703,Grado
+HO_NPER,Número de personas que viven en el hogar (incluido el entrevistado),A,TNPER,0,0,239,0,0,,239,0.7551104230514044,Grado
+HO_NPER_TR,Número de personas que viven en el hogar y estan trabajando actualmente (incluido el entrevistado),A,TNPER,0,0,821,0,0,,821,2.59391488420587,Grado
+HO_TIPO,Tipo de hogar,A,TTIPO,0,0,181,0,0,,181,0.5718618685033647,Grado
+ALSSM15,Afiliado a la Seguridad Social en algún día de Marzo de 2015,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+COTIZ15,Cotización a la SS en marzo de 2015 (cuenta propia o ajena),A,TCOTIZ,16254,0,0,0,0,,16254,51.35382768316957,Grado
+DIAS15,Días cotizados a la SS en marzo de 2015,N,,0,16254,0,0,0,,16254,51.35382768316957,Grado
+BCOTC15,Base de cotización a la SS en marzo de 2015 de los empleados por cuenta ajena (Quintiles). Las bases de cotización se han calculado prorrateando las correspondientes a contratos con duración inferior a 31 días. Los límites inferiores y medianas de cada quintil se pueden consultar en la tabla 13.15 de cifras absolutas de la publicación de la encuesta en la página web del INE.,A,TQuintl,17434,0,74,0,0,,17508,55.31578781081167,Grado
+ALSSM16,Afiliado a la Seguridad Social en algún día de Marzo de 2016,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+COTIZ16,Cotización a la SS en marzo de 2016 (cuenta propia o ajena),A,TCOTIZ,11798,0,0,0,0,,11798,37.27528356134087,Grado
+DIAS16,Días cotizados a la SS en marzo de 2016,N,,0,11798,0,0,0,,11798,37.27528356134087,Grado
+BCOTC16,Base de cotización a la SS en marzo de 2016 de los empleados por cuenta ajena (Quintiles). Las bases de cotización se han calculado prorrateando las correspondientes a contratos con duración inferior a 31 días. Los límites inferiores y medianas de cada quintil se pueden consultar en la tabla 13.15 de cifras absolutas de la publicación de la encuesta en la página web del INE.,A,TQuintl,13225,0,134,0,0,,13359,42.207197244952766,Grado
+ALSSM17,Afiliado a la Seguridad Social en algún día de Marzo de 2017,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+COTIZ17,Cotización a la SS en marzo de 2017 (cuenta propia o ajena),A,TCOTIZ,9154,0,0,0,0,,9154,28.9216770402199,Grado
+DIAS17,Días cotizados a la SS en marzo de 2017,N,,0,9154,0,0,0,,9154,28.9216770402199,Grado
+BCOTC17,Base de cotización a la SS en marzo de 2017 de los empleados por cuenta ajena (Quintiles). Las bases de cotización se han calculado prorrateando las correspondientes a contratos con duración inferior a 31 días. Los límites inferiores y medianas de cada quintil se pueden consultar en la tabla 13.15 de cifras absolutas de la publicación de la encuesta en la página web del INE.,A,TQuintl,10772,0,81,0,0,,10853,34.289595905342644,Grado
+ALSSM18,Afiliado a la Seguridad Social en algún día de Marzo de 2018,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+COTIZ18,Cotización a la SS en marzo de 2018 (cuenta propia o ajena),A,TCOTIZ,7600,0,0,0,0,,7600,24.011879561467254,Grado
+DIAS18,Días cotizados a la SS en marzo de 2018,N,,0,7600,0,0,0,,7600,24.011879561467254,Grado
+BCOTC18,Base de cotización a la SS en marzo de 2018 de los empleados por cuenta ajena (Quintiles). Las bases de cotización se han calculado prorrateando las correspondientes a contratos con duración inferior a 31 días. Los límites inferiores y medianas de cada quintil se pueden consultar en la tabla 13.15 de cifras absolutas de la publicación de la encuesta en la página web del INE.,A,TQuintl,9367,0,52,0,0,,9419,29.758933367034217,Grado
+ALSSM19,Afiliado a la Seguridad Social en algún día de Marzo de 2019,A,T1SINO,0,0,0,0,0,,0,0.0,Grado
+COTIZ19,Cotización a la SS en marzo de 2019 (cuenta propia o ajena),A,TCOTIZ,6649,0,0,0,0,,6649,21.00723515844681,Grado
+DIAS19,Días cotizados a la SS en marzo de 2019,N,,0,6649,0,0,0,,6649,21.00723515844681,Grado
+BCOTC19,Base de cotización a la SS en marzo de 2019 de los empleados por cuenta ajena (Quintiles). Las bases de cotización se han calculado prorrateando las correspondientes a contratos con duración inferior a 31 días. Los límites inferiores y medianas de cada quintil se pueden consultar en la tabla 13.15 de cifras absolutas de la publicación de la encuesta en la página web del INE.,A,TQuintl,8508,0,43,0,0,,8551,27.016523964487693,Grado
+N_CURS,Número de cursos de formación del SEPE realizados desde que acabó la carrera,A,TNuCurs,0,0,0,0,0,,0,0.0,Grado
+DENCUR1,Denominación del primer curso de formación del SEPE realizado desde que acabó la carrera,A,TDsCurs,30208,0,11,0,0,,30219,95.47565637736565,Grado
+DURCUR1,Duración del primer curso de formación del SEPE realizado desde que acabó la carrera,A,TDrCurs,30208,0,0,0,0,,30208,95.44090234115826,Grado
+RESCUR1,Resultado del primer curso de formación del SEPE realizado desde que acabó la carrera,A,TReCurs,30208,0,0,0,0,,30208,95.44090234115826,Grado
+ANHCUR1,Año de finalización del primer curso de formación del SEPE realizado desde que acabó la carrera,A,TAnCurs,30208,0,0,0,0,,30208,95.44090234115826,Grado
+DENCUR2,Denominación del segundo curso de formación del SEPE realizado desde que acabó la carrera,A,TDsCurs,31335,0,0,0,0,,31335,99.00161132349689,Grado
+DURCUR2,Duración del segundo curso de formación del SEPE realizado desde que acabó la carrera,A,TDrCurs,31335,0,0,0,0,,31335,99.00161132349689,Grado
+RESCUR2,Resultado del segundo curso de formación del SEPE realizado desde que acabó la carrera,A,TReCurs,31335,0,0,0,0,,31335,99.00161132349689,Grado
+ANHCUR2,Año de finalización del segundo curso de formación del SEPE realizado desde que acabó la carrera,A,TAnCurs,31335,0,0,0,0,,31335,99.00161132349689,Grado
+DENCUR3,Denominación del tercer curso de formación del SEPE realizado desde que acabó la carrera,A,TDsCurs,31584,0,1,0,0,,31585,99.79147578275568,Grado
+DURCUR3,Duración del tercer curso de formación del SEPE realizado desde que acabó la carrera,A,TDrCurs,31584,0,0,0,0,,31584,99.78831632491864,Grado
+RESCUR3,Resultado del tercer curso de formación del SEPE realizado desde que acabó la carrera,A,TReCurs,31584,0,0,0,0,,31584,99.78831632491864,Grado
+ANHCUR3,Año de finalización del tercer curso de formación del SEPE realizado desde que acabó la carrera,A,TAnCurs,31584,0,0,0,0,,31584,99.78831632491864,Grado
+DENCUR4,Denominación del cuarto curso de formación del SEPE realizado desde que acabó la carrera,A,TDsCurs,31637,0,0,0,0,,31637,99.95576759028151,Grado
+DURCUR4,Duración del cuarto curso de formación del SEPE realizado desde que acabó la carrera,A,TDrCurs,31637,0,0,0,0,,31637,99.95576759028151,Grado
+RESCUR4,Resultado del cuarto curso de formación del SEPE realizado desde que acabó la carrera,A,TReCurs,31637,0,0,0,0,,31637,99.95576759028151,Grado
+ANHCUR4,Año de finalización del cuarto curso de formación del SEPE realizado desde que acabó la carrera,A,TAnCurs,31637,0,0,0,0,,31637,99.95576759028151,Grado
+DENCUR5,Denominación del quinto curso de formación del SEPE realizado desde que acabó la carrera,A,TDsCurs,31649,0,0,0,0,,31649,99.99368108432593,Grado
+DURCUR5,Duración del quinto curso de formación del SEPE realizado desde que acabó la carrera,A,TDrCurs,31649,0,0,0,0,,31649,99.99368108432593,Grado
+RESCUR5,Resultado del quinto curso de formación del SEPE realizado desde que acabó la carrera,A,TReCurs,31649,0,0,0,0,,31649,99.99368108432593,Grado
+ANHCUR5,Año de finalización del quinto curso de formación del SEPE realizado desde que acabó la carrera,A,TAnCurs,31649,0,0,0,0,,31649,99.99368108432593,Grado
+DENCUR6,Denominación del sexto curso de formación del SEPE realizado desde que acabó la carrera,A,TDsCurs,31650,0,0,0,0,,31650,99.99684054216297,Grado
+DURCUR6,Duración del sexto curso de formación del SEPE realizado desde que acabó la carrera,A,TDrCurs,31650,0,0,0,0,,31650,99.99684054216297,Grado
+RESCUR6,Resultado del sexto curso de formación del SEPE realizado desde que acabó la carrera,A,TReCurs,31650,0,0,0,0,,31650,99.99684054216297,Grado
+ANHCUR6,Año de finalización del sexto curso de formación del SEPE realizado desde que acabó la carrera,A,TAnCurs,31650,0,0,0,0,,31650,99.99684054216297,Grado
+FACTOR,Factor de elevación (seis decimales ),N,,0,0,0,0,0,,0,0.0,Grado
+IDENT,Nº de identificación de la persona,N,,0,0,0,0,0,,0,0.0,Máster
+SEXO,Sexo,A,TSEXO,0,0,0,0,0,,0,0.0,Máster
+EDAD,Grupo de edad (a 31-dic-2019),A,TEDAD,0,0,0,0,0,,0,0.0,Máster
+NACIO,Nacionalidad,A,TNACIO,0,0,0,0,0,,0,0.0,Máster
+NACIO1,País de nacionalidad 1 ,A,TNACIOP,11146,0,21,0,0,,11167,97.24810589567187,Máster
+NACIO2,País de nacionalidad 2,A,TNACIOP,11472,0,0,0,0,,11472,99.90420621788732,Máster
+PAIS_NACI,País de nacimiento,A,TNACIP,0,0,0,0,0,,0,0.0,Máster
+TITU,Titulación,A,TTITULA,0,0,0,0,0,,0,0.0,Máster
+RAMA,Rama de conocimiento de la titulación,A,TRAMA,0,0,0,0,0,,0,0.0,Máster
+AMBITO,Ámbito de estudio del máster,A,T2AMBIT,0,0,0,0,0,,0,0.0,Máster
+T_UNIV,Tipo de Universidad,A,TTPUNIV,0,0,0,0,0,,0,0.0,Máster
+DISCA,Tiene discapacidad reconocida superior al 33%,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+PROXY,Tipo de entrevista (directa o proxy),A,TPROXY,0,0,0,0,0,,0,0.0,Máster
+LUG_RES_PAIS,País de residencia actual,A,T1PAIS,0,0,0,0,0,,0,0.0,Máster
+PAIS_NAC_PADRE,País de nacimiento del padre,A,TNACIP,0,0,82,0,0,,82,0.7140991030218584,Máster
+ESTUDIOS_PADRE,Nivel de formación máximo alcanzado por el padre,A,TNFORMA,0,0,720,0,0,,720,6.270138465557781,Máster
+PAIS_NAC_MADRE,País de nacimiento de la madre,A,TNACIP,0,0,159,0,0,,159,1.3846555778106766,Máster
+ESTUDIOS_MADRE,Nivel de formación máximo alcanzado por la madre,A,TNFORMA,0,0,499,0,0,,499,4.345554297657406,Máster
+EST_B1,Disfrutó de alguna beca durante sus estudios,A,T2SINO,0,0,18,0,0,,18,0.15675346163894455,Máster
+EST_B2_1,Disfrutó de alguna beca: Beca general para el estudio,A,T2SINO,8191,0,79,0,0,,8270,72.0195070974484,Máster
+EST_B2_2,Disfrutó de alguna beca: Premio o beca de excelencia,A,T2SINO,8191,0,79,0,0,,8270,72.0195070974484,Máster
+EST_B2_3,Disfrutó de alguna beca: Beca de colaboración en la Universidad,A,T2SINO,8191,0,79,0,0,,8270,72.0195070974484,Máster
+EST_B2_4,"Disfrutó de alguna beca: Beca de prácticas externas, para prestar un servicio o desempeñar un trabajo fuera de la Universidad",A,T2SINO,8191,0,79,0,0,,8270,72.0195070974484,Máster
+EST_B2_5,Disfrutó de alguna beca: Beca para realizar estudios fuera de España (incluidas becas complemento a programas Erasmus),A,T2SINO,8191,0,79,0,0,,8270,72.0195070974484,Máster
+EST_M1,Realizó parte de sus estudios en el extranjero,A,T2SINO,0,0,3,0,0,,3,0.026125576939824088,Máster
+EST_M2,Programa o beca de movilidad,A,T2ESTM,11232,0,0,0,0,,11232,97.81416006270138,Máster
+EST_M3,País de destino,A,T2PAIS,10931,0,10,0,0,,10941,95.27997909953845,Máster
+EST_M4,Meses en el extranjero,A,T4ESTM,10931,0,17,0,0,,10948,95.3409387790647,Máster
+EST_MES,Realizó parte de sus estudios en otra universidad española,A,T2SINO,0,0,10,0,0,,10,0.08708525646608029,Máster
+EST_B8,Motivo principal por el que ha realizado sus estudios,A,TMOTEST,0,0,14,0,0,,14,0.12191935905251242,Máster
+SAT1,Si tuviese que empezar volvería a cursar estudios universitarios,A,T2SINO,0,0,213,0,0,,213,1.8549159627275102,Máster
+SAT2,Si tuviese que empezar volvería a estudiar la misma titulación,A,T2SINO,1345,0,41,0,0,,1386,12.070016546198728,Máster
+EST_B11_1,Otros estudios: Grado / Diplomatura / Licenciatura o equivalente,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B11_2,Otros estudios: Máster universitario,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B11_3,Otros estudios: Doctorado universitario,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B11_4,"Otros estudios: Estudios artísticos superiores (artes plásticas, diseño, música y danza, arte dramático o conservación y restauración de bienes culturales)",A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B11_5,"Otros estudios: Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B11_6,"Otros estudios: Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B12,Nº de otros estudios: Grado / Diplomatura / Licenciatura o equivalente,A,TNUMEST,81,0,0,0,0,,81,0.7053905773752503,Máster
+EST_B13_AMB1,Ámbito de estudio 1 Grado / Diplomatura / Licenciatura o equivalente,A,T4AMBIT,81,0,331,0,0,,412,3.587912566402508,Máster
+EST_B14_1,Momento en que se terminó 1 Grado / Diplomatura / Licenciatura o equivalente,A,T1ESTMN,81,0,296,0,0,,377,3.283114168771227,Máster
+EST_B15_1,Donde se cursó 1 Grado / Diplomatura / Licenciatura o equivalente,A,TESTEXT,81,0,96,0,0,,177,1.5414090394496212,Máster
+EST_B13_AMB2,Ámbito de estudio 2 Grado / Diplomatura / Licenciatura o equivalente,A,T4AMBIT,9118,0,33,0,0,,9151,79.69171819211007,Máster
+EST_B14_2,Momento en que se terminó 2 Grado / Diplomatura / Licenciatura o equivalente,A,T1ESTMN,9118,0,46,0,0,,9164,79.80492902551597,Máster
+EST_B15_2,Donde se cursó 2 Grado / Diplomatura / Licenciatura o equivalente,A,TESTEXT,9118,0,10,0,0,,9128,79.49142210223809,Máster
+EST_B13_AMB3,Ámbito de estudio 3 Grado / Diplomatura / Licenciatura o equivalente,A,T4AMBIT,11270,0,7,0,0,,11277,98.20604371679875,Máster
+EST_B14_3,Momento en que se terminó 3 Grado / Diplomatura / Licenciatura o equivalente,A,T1ESTMN,11270,0,12,0,0,,11282,98.24958634503179,Máster
+EST_B15_3,Donde se cursó 3 Grado / Diplomatura / Licenciatura o equivalente,A,TESTEXT,11270,0,6,0,0,,11276,98.19733519115213,Máster
+EST_B16,Nº de otros estudios: Máster universitario,A,TNUMEST,7855,0,0,0,0,,7855,68.40546895410607,Máster
+EST_B17_M1,Rama de conocimiento 1 Máster universitario,A,TRAMA,7855,0,0,0,0,,7855,68.40546895410607,Máster
+EST_B18_1,Momento en que se terminó 1 Máster universitario,A,T2ESTMN,7855,0,9,0,0,,7864,68.48384568492554,Máster
+EST_B19_1,Donde se cursó 1 Máster universitario,A,TESTEXT,7855,0,4,0,0,,7859,68.4403030566925,Máster
+EST_B17_M2,Rama de conocimiento 2 Máster universitario,A,TRAMA,10900,0,0,0,0,,10900,94.92292954802753,Máster
+EST_B18_2,Momento en que se terminó 2 Máster universitario,A,T2ESTMN,10900,0,1,0,0,,10901,94.93163807367412,Máster
+EST_B19_2,Donde se cursó 2 Máster universitario,A,TESTEXT,10900,0,2,0,0,,10902,94.94034659932073,Máster
+EST_B17_M3,Rama de conocimiento 3 Máster universitario,A,TRAMA,11384,0,0,0,0,,11384,99.1378559609858,Máster
+EST_B18_3,Momento en que se terminó 3 Máster universitario,A,T2ESTMN,11384,0,0,0,0,,11384,99.1378559609858,Máster
+EST_B19_3,Donde se cursó 3 Máster universitario,A,TESTEXT,11384,0,0,0,0,,11384,99.1378559609858,Máster
+EST_B21,Rama de conocimiento del Doctorado universitario más importante,A,TRAMA,10169,0,0,0,0,,10169,88.55699730035705,Máster
+EST_B22,Momento en que se terminó el Doctorado universitario más importante,A,T2ESTMN,10169,0,4,0,0,,10173,88.59183140294348,Máster
+EST_B23,Donde se cursó el Doctorado universitario más importante,A,TESTEXT,10169,0,53,0,0,,10222,89.01854915962728,Máster
+EST_B24,"Nº de otros estudios: Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TNUMEST,10520,0,0,0,0,,10520,91.61368980231647,Máster
+EST_B25_FA1,"Familia de estudio 1 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TFAMIGS,10520,0,17,0,0,,10537,91.7617347383088,Máster
+EST_B26_1,"Momento en que se terminó 1 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,T2ESTMN,10520,0,3,0,0,,10523,91.63981537925629,Máster
+EST_B27_1,"Donde se cursó 1 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TESTEXT,10520,0,2,0,0,,10522,91.63110685360968,Máster
+EST_B25_FA2,"Familia de estudio 2 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TFAMIGS,11408,0,0,0,0,,11408,99.3468605765044,Máster
+EST_B26_2,"Momento en que se terminó 2 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,T2ESTMN,11408,0,0,0,0,,11408,99.3468605765044,Máster
+EST_B27_2,"Donde se cursó 2 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TESTEXT,11408,0,0,0,0,,11408,99.3468605765044,Máster
+EST_B25_FA3,"Familia de estudio 3 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TFAMIGS,11473,0,0,0,0,,11473,99.91291474353392,Máster
+EST_B26_3,"Momento en que se terminó 3 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,T2ESTMN,11473,0,0,0,0,,11473,99.91291474353392,Máster
+EST_B27_3,"Donde se cursó 3 Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",A,TESTEXT,11473,0,0,0,0,,11473,99.91291474353392,Máster
+EST_B28,"Nº de otros estudios: Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TNUMEST,11195,0,0,0,0,,11195,97.4919446137769,Máster
+EST_B29_FA1,"Familia de estudio 1 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TFAMIGM,11195,0,3,0,0,,11198,97.51807019071671,Máster
+EST_B30_1,"Momento en que se terminó 1 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,T2ESTMN,11195,0,1,0,0,,11196,97.5006531394235,Máster
+EST_B31_1,"Donde se cursó 1 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TESTEXT,11195,0,0,0,0,,11195,97.4919446137769,Máster
+EST_B29_FA2,"Familia de estudio 2 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TFAMIGM,11469,0,0,0,0,,11469,99.87808064094749,Máster
+EST_B30_2,"Momento en que se terminó 2 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,T2ESTMN,11469,0,0,0,0,,11469,99.87808064094749,Máster
+EST_B31_2,"Donde se cursó 2 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TESTEXT,11469,0,0,0,0,,11469,99.87808064094749,Máster
+EST_B29_FA3,"Familia de estudio 3 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TFAMIGM,11482,0,0,0,0,,11482,99.99129147435339,Máster
+EST_B30_3,"Momento en que se terminó 3 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,T2ESTMN,11482,0,0,0,0,,11482,99.99129147435339,Máster
+EST_B31_3,"Donde se cursó 3 Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",A,TESTEXT,11482,0,0,0,0,,11482,99.99129147435339,Máster
+EST2_NC,Estudios en curso,A,TESTCRS,0,0,212,0,0,,212,1.846207437080902,Máster
+IDI_MT1,Idioma materno 1,A,Tidioma,0,0,0,0,0,,0,0.0,Máster
+IDI_MT2,Idioma materno 2,A,Tidioma,8303,0,0,0,0,,8303,72.30688844378646,Máster
+IDIOMAS,Nº de idiomas que habla (sin contar los maternos),A,TNUMIDI,0,0,78,0,0,,78,0.6792650004354263,Máster
+IDIOMA1,Idioma 1,A,Tidioma,491,0,145,0,0,,636,5.538622311242706,Máster
+NIV_ID1,Nivel del idioma 1,A,TNivIdi,636,0,88,0,0,,724,6.304972568144213,Máster
+ACREIDI1,Tiene acreditación oficial para idioma 1,A,T2SINO,636,0,34,0,0,,670,5.83471218322738,Máster
+TIPOACREIDI1,Nivel máximo acreditación para idioma 1,A,TIPACRE,4598,0,155,0,0,,4753,41.39162239832797,Máster
+IDIOMA2,Idioma 2,A,Tidioma,5959,0,35,0,0,,5994,52.19890272576853,Máster
+NIV_ID2,Nivel del idioma 2,A,TNivIdi,5994,0,42,0,0,,6036,52.56466080292606,Máster
+ACREIDI2,Tiene acreditación oficial para idioma 2,A,T2SINO,5994,0,27,0,0,,6021,52.43403291822695,Máster
+TIPOACREIDI2,Nivel máximo acreditación para idioma 2,A,TIPACRE,8962,0,55,0,0,,9017,78.5247757554646,Máster
+IDIOMA3,Idioma 3,A,Tidioma,9913,0,6,0,0,,9919,86.37986588870504,Máster
+NIV_ID3,Nivel del idioma 3,A,TNivIdi,9919,0,11,0,0,,9930,86.47565967081773,Máster
+ACREIDI3,Tiene acreditación oficial para idioma 3,A,T2SINO,9919,0,23,0,0,,9942,86.58016197857702,Máster
+TIPOACREIDI3,Nivel máximo acreditación para idioma 3,A,TIPACRE,10894,0,17,0,0,,10911,95.0187233301402,Máster
+IDIOMA4,Idioma 4,A,Tidioma,11131,0,1,0,0,,11132,96.94330749804058,Máster
+NIV_ID4,Nivel del idioma 4,A,TNivIdi,11132,0,0,0,0,,11132,96.94330749804058,Máster
+ACREIDI4,Tiene acreditación oficial para idioma 4,A,T2SINO,11132,0,10,0,0,,11142,97.03039275450666,Máster
+TIPOACREIDI4,Nivel máximo acreditación para idioma 4,A,TIPACRE,11368,0,3,0,0,,11371,99.0246451275799,Máster
+TITIDI,Tiene título de la Escuela Oficial de Idiomas,A,T2SINO,3969,0,7,0,0,,3976,34.62509797091353,Máster
+TIC,Capacidad para usar el ordenador u otros dispositivos informáticos,A,TTIC,0,0,15,0,0,,15,0.13062788469912043,Máster
+EST_B38_1,Ha realizado cursos conducentes a Certificado de Profesionalidad Nivel 1,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B39_1,Le ha sido útil para el trabajo los cursos conducentes a Certificado de Profesionalidad Nivel 1,A,T2SINO,11225,0,1,0,0,,11226,97.76190890882174,Máster
+EST_B38_2,Ha realizado cursos conducentes a Certificado de Profesionalidad Nivel 2,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B39_2,Le ha sido útil para el trabajo los cursos conducentes a Certificado de Profesionalidad Nivel 2,A,T2SINO,11288,0,4,0,0,,11292,98.33667160149787,Máster
+EST_B38_3,Ha realizado cursos conducentes a Certificado de Profesionalidad Nivel 3,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B39_3,Le ha sido útil para el trabajo los cursos conducentes a Certificado de Profesionalidad Nivel 3,A,T2SINO,11114,0,6,0,0,,11120,96.83880519028129,Máster
+EST_B38_4,Ha realizado otros cursos de Formación Ocupacional de los Servicios Públicos de Empleo,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B39_4,Le ha sido útil para el trabajo los otros cursos de Formación Ocupacional de los Servicios Públicos de Empleo,A,T2SINO,10148,0,8,0,0,,10156,88.44378646695115,Máster
+EST_B38_5,Ha realizado cursos de idiomas,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B39_5,Le ha sido útil para el trabajo los cursos de idiomas,A,T2SINO,5617,0,12,0,0,,5629,49.020290864756596,Máster
+EST_B38_6,Ha realizado cursos de informática,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B39_6,Le ha sido útil para el trabajo los cursos de informática,A,T2SINO,8630,0,11,0,0,,8641,75.25037011233998,Máster
+EST_B38_7,Ha realizado otros estudios no reglados,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+EST_B39_7,Le ha sido útil para el trabajo los otros estudios no reglados,A,T2SINO,6295,0,143,0,0,,6438,56.0654881128625,Máster
+MOV_IN,Movilidad a otra provincia dentro de España tras finalizar los estudios,A,T2SINO,29,0,13,0,0,,42,0.3657580771575372,Máster
+MOVRAZ1,Razón del cambio de provincia: haber encontrado un trabajo,A,T2SINO,8479,0,30,0,0,,8509,74.10084472698773,Máster
+MOVRAZ2,Razón del cambio de provincia: buscar empleo u otros motivos económicos,A,T2SINO,8479,0,30,0,0,,8509,74.10084472698773,Máster
+MOVRAZ3,Razón del cambio de provincia: factores académicos: continuar estudiando o investigando,A,T2SINO,8479,0,30,0,0,,8509,74.10084472698773,Máster
+MOVRAZ4,Razón del cambio de provincia: factores personales o familiares,A,T2SINO,8479,0,30,0,0,,8509,74.10084472698773,Máster
+MOVRAZ5,Razón del cambio de provincia: otros motivos ,A,T2SINO,8479,0,30,0,0,,8509,74.10084472698773,Máster
+MVFUERA,Ha vivido fuera de España desde que se ha titulado / Ha vivido en otro país distinto del que reside actualmente/ Ha vivido en otro país distinto del que era su residencia antes de comenzar sus estudios,A,T2SINO,0,0,16,0,0,,16,0.13933641034572847,Máster
+MOVPAI1,País o región 1,A,TPAIMOV,9405,0,10,0,0,,9415,81.9907689628146,Máster
+MOVPAI2,País o región 2,A,TPAIMOV,9405,0,10,0,0,,9415,81.9907689628146,Máster
+MOVPAI3,País o región 3,A,TPAIMOV,9405,0,10,0,0,,9415,81.9907689628146,Máster
+MOVRA21,Razón de irse a vivir fuera de España: haber encontrado un trabajo,A,T2SINO,9084,0,9,0,0,,9093,79.1866237046068,Máster
+MOVRA22,Razón de irse a vivir fuera de España: buscar empleo u otros motivos económicos,A,T2SINO,9084,0,9,0,0,,9093,79.1866237046068,Máster
+MOVRA23,Razón de irse a vivir fuera de España: factores académicos: continuar estudiando o investigando,A,T2SINO,9084,0,9,0,0,,9093,79.1866237046068,Máster
+MOVRA24,Razón de irse a vivir fuera de España: factores personales o familiares,A,T2SINO,9084,0,9,0,0,,9093,79.1866237046068,Máster
+MOVRA25,Razón de irse a vivir fuera de España: factores administrativos (finalización de permiso de residencia o visado...),A,T2SINO,9084,0,9,0,0,,9093,79.1866237046068,Máster
+MOVRA26,Razón de irse a vivir fuera de España: otros motivos ,A,T2SINO,9084,0,9,0,0,,9093,79.1866237046068,Máster
+MOV_C7,Se ha planteado vivir fuera de España,A,TVIVIRF,537,0,634,0,0,,1171,10.197683532178003,Máster
+MOV_C8_1,Razón de plantearse vivir fuera de España: haber encontrado un trabajo,A,T2SINO,9633,0,1,0,0,,9634,83.89793607942175,Máster
+MOV_C8_2,Razón de plantearse vivir fuera de España: buscar empleo u otros motivos económicos,A,T2SINO,9633,0,1,0,0,,9634,83.89793607942175,Máster
+MOV_C8_3,Razón de plantearse vivir fuera de España: factores académicos: continuar estudiando o investigando,A,T2SINO,9633,0,1,0,0,,9634,83.89793607942175,Máster
+MOV_C8_4,Razón de plantearse vivir fuera de España: factores personales o familiares,A,T2SINO,9633,0,1,0,0,,9634,83.89793607942175,Máster
+MOV_C8_5,Razón de plantearse vivir fuera de España: factores administrativos (finalización de permiso de residencia o visado...),A,T2SINO,9633,0,1,0,0,,9634,83.89793607942175,Máster
+MOV_C8_6,Razón de plantearse vivir fuera de España: otros motivos ,A,T2SINO,9633,0,1,0,0,,9634,83.89793607942175,Máster
+MOV_C9,País o región a la que se trasladaría o se va a trasladar,A,TPAIMOV,9633,0,400,0,0,,10033,87.37263781241835,Máster
+RETORNO,Tiene previsto volver a vivir en España,A,T2SINO,10827,0,20,0,0,,10847,94.4613776887573,Máster
+TRBPRN1,Situación laboral actual,A,T1TRBPN,0,0,0,0,0,,0,0.0,Máster
+TRBPRN2,Situación de inactividad,A,T2TRBPN,10867,0,9,0,0,,10876,94.71392493250893,Máster
+TRINAC_D4,Inactivo: Ha buscado empleo alguna vez desde que se tituló,A,T2SINO,10867,0,2,0,0,,10869,94.65296525298267,Máster
+TRINAC_D5,Inactivo: Momento en el que empezó a buscar trabajo,A,T1MOBUT,10976,0,6,0,0,,10982,95.63702865104938,Máster
+TRINAC_D6,Inactivo: Tiempo que ha estado buscando trabajo,A,T1TIEMP,10976,0,12,0,0,,10988,95.68927980492903,Máster
+TRPARA_D5,En desempleo: Momento en el que empezó a buscar trabajo,A,T1MOBUT,10700,0,18,0,0,,10718,93.33797788034485,Máster
+TRPARA_D6,En desempleo: Tiempo que ha estado buscando trabajo,A,T1TIEMP,10700,0,32,0,0,,10732,93.45989723939738,Máster
+TRPARA_D7_1,"En desempleo: Búsqueda de empleo: a través de ofertas de trabajo en el periódico,  internet…",A,T2SINO,10700,0,12,0,0,,10712,93.28572672646521,Máster
+TRPARA_D7_2,En desempleo: Búsqueda de empleo: a través de los servicios públicos de empleo,A,T2SINO,10700,0,12,0,0,,10712,93.28572672646521,Máster
+TRPARA_D7_3,"En desempleo: Búsqueda de empleo: a través de los servicios de empleo de la universidad (bolsa de trabajo, asociaciones de exalumnos, ...)",A,T2SINO,10700,0,12,0,0,,10712,93.28572672646521,Máster
+TRPARA_D7_4,En desempleo: Búsqueda de empleo: a través de empresas de trabajo temporal,A,T2SINO,10700,0,12,0,0,,10712,93.28572672646521,Máster
+TRPARA_D7_5,En desempleo: Búsqueda de empleo: a través de una bolsa de empleo,A,T2SINO,10700,0,12,0,0,,10712,93.28572672646521,Máster
+TRPARA_D7_6,"En desempleo: Búsqueda de empleo: buscando ayuda entre profesionales conocidos del sector o contactos personales (familia, amigos)",A,T2SINO,10700,0,12,0,0,,10712,93.28572672646521,Máster
+TRPARA_D7_7,En desempleo: Búsqueda de empleo: contactando directamente con las empresas,A,T2SINO,10700,0,12,0,0,,10712,93.28572672646521,Máster
+TRPARA_D7_8,En desempleo: Búsqueda de empleo: esta preparando o preparó unas oposiciones,A,T2SINO,10700,0,12,0,0,,10712,93.28572672646521,Máster
+TRPARA_D7_9,En desempleo: Búsqueda de empleo: buscando equipamiento para establecer su propio negocio,A,T2SINO,10700,0,12,0,0,,10712,93.28572672646521,Máster
+TRPARA_D7_10,En desempleo: Búsqueda de empleo: otra forma,A,T2SINO,10700,0,12,0,0,,10712,93.28572672646521,Máster
+TRPARA_D8_1,En desempleo: Dificultades para encontrar empleo: carencias en la formación universitaria recibida,A,TIMPORT,10700,0,30,0,0,,10730,93.44248018810416,Máster
+TRPARA_D8_2,"En desempleo: Dificultades para encontrar empleo: actividades personales que impiden trabajar (seguir estudiando, familia, otras...)",A,TIMPORT,10700,0,32,0,0,,10732,93.45989723939738,Máster
+TRPARA_D8_3,En desempleo: Dificultades para encontrar empleo: falta de experiencia profesional ,A,TIMPORT,10700,0,26,0,0,,10726,93.40764608551773,Máster
+TRPARA_D8_4,"En desempleo: Dificultades para encontrar empleo: exigencia de tener un trabajo acorde con sus expectativas económicas, profesionales,... ",A,TIMPORT,10700,0,30,0,0,,10730,93.44248018810416,Máster
+TRPARA_D8_5,En desempleo: Dificultades para encontrar empleo: falta de conocimientos de idiomas,A,TIMPORT,10700,0,32,0,0,,10732,93.45989723939738,Máster
+TRPARA_D8_6,En desempleo: Dificultades para encontrar empleo: falta de conocimientos informáticos,A,TIMPORT,10700,0,34,0,0,,10734,93.47731429069059,Máster
+TRAC_D9,Actualmente trabaja en más de un empleo,A,T2SINO,1399,0,5,0,0,,1404,12.226770007837672,Máster
+LUG_TRAB_PAIS,País de trabajo actual,A,T1PAIS,1399,0,0,0,0,,1399,12.183227379604633,Máster
+SIT_PRO,Situación profesional actual,A,TStProf,1399,0,0,0,0,,1399,12.183227379604633,Máster
+JORNADA,Tipo de jornada de trabajo actual,A,TJornad,1399,0,0,0,0,,1399,12.183227379604633,Máster
+TRABOC,Ocupación que desempeña en el puesto de trabajo actual,A,TOcupac,1399,0,7,0,0,,1406,12.244187059130889,Máster
+TR_CNAE,Actividad principal del establecimiento o local donde trabaja actual,A,TCNAE,1399,0,39,0,0,,1438,12.522859879822345,Máster
+TR_TAM,Número de personas trabajando en la empresa donde trabaja actualmente,A,TTamano,1399,0,97,0,0,,1496,13.027954367325611,Máster
+TR_ANIO,Año en el que empezó a trabajar en este último empleo,A,TAnio,1399,0,39,0,0,,1438,12.522859879822345,Máster
+TR_SUELDO,Sueldo mensual neto actual,A,TSUELDO,1399,0,311,0,0,,1710,14.89157885569973,Máster
+TR_D19,Nivel de formación más apropiado para realizar el trabajo actual,A,TNivEst,1399,0,68,0,0,,1467,12.775407123573979,Máster
+TR_D20,Área de estudio más apropiada para el trabajo actual,A,TAreEst,1399,0,85,0,0,,1484,12.923452059566316,Máster
+TR_D21,Se hace uso en el trabajo actual de los conocimientos y habilidades adquiridos en estos estudios,A,T2SINO,1399,0,42,0,0,,1441,12.548985456762171,Máster
+TR_D22_1,Factores para conseguir trabajo: los conocimientos teóricos ,A,TFacTrb,2283,0,137,0,0,,2420,21.07463206479143,Máster
+TR_D22_2,Factores para conseguir trabajo: las habilidades prácticas,A,TFacTrb,2283,0,152,0,0,,2435,21.20525994949055,Máster
+TR_D22_3,Factores para conseguir trabajo: conocer idiomas ,A,TFacTrb,2283,0,167,0,0,,2450,21.33588783418967,Máster
+TR_D22_4,Factores para conseguir trabajo: la formación o el dominio de la informática y de las tecnologías de la información y la comunicación,A,TFacTrb,2283,0,163,0,0,,2446,21.30105373160324,Máster
+TR_D22_5,"Factores para conseguir trabajo: las competencias personales y sociales: personalidad, habilidades sociales, comunicación, capacidad de trabajar en grupo",A,TFacTrb,2283,0,156,0,0,,2439,21.240094052076984,Máster
+TR_D22_6,"Factores para conseguir trabajo: la capacidad de gestión, planificación y emprendimiento",A,TFacTrb,2283,0,184,0,0,,2467,21.483932770182008,Máster
+TR_D23,Ha intentado conseguir otro trabajo remunerado en las últimas cuatro semanas,A,T3SiNo,1399,0,30,0,0,,1429,12.444483149002874,Máster
+HL_E0,Ha trabajado antes de comenzar el máster,A,TRABMAS,0,0,0,0,0,,0,0.0,Máster
+HL_E00,Momento en el que dejó de trabajar antes de comenzar el máster,A,TMODEJ,8801,0,90,0,0,,8891,77.42750152399199,Máster
+HL_E1,"Ha realizado prácticas en empresas, instituciones o similares",A,TPRAC,0,0,0,0,0,,0,0.0,Máster
+HL_E2,Meses de prácticas,A,T4ESTM,4151,0,102,0,0,,4253,37.03735957502395,Máster
+HL_E3,Ha tenido algún trabajo remunerado durante la realización de los estudios,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+HL_E5,Continuó en ese trabajo durante al menos 6 meses después de acabar estos estudios,A,T2SINO,4786,0,0,0,0,,4786,41.679003744666026,Máster
+HL_JOR,Tipo de jornada de ese trabajo,A,TJornad,4786,0,4,0,0,,4790,41.713837847252464,Máster
+HL_E7,Mejoraron las condiciones del trabajo en el que continuó después de acabar estos estudios,A,T2SINO,6733,0,20,0,0,,6753,58.80867369154402,Máster
+HL_E8,"Mientras tenía ese empleo, buscó un trabajo mejor",A,T2SINO,6733,0,109,0,0,,6842,59.58373247409213,Máster
+HA_TRAB,Ha tenido algún trabajo remunerado desde que finalizó los estudios,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+HATR_E11,Tiempo transcurrido desde que finalizó estos estudios hasta que empezó a trabajar,A,T2TIEMP,145,0,129,0,0,,274,2.3861360271706,Máster
+HATR_E12,Momento en el que empezó a buscar trabajo,A,T2MOBUT,145,0,238,0,0,,383,3.3353653226508753,Máster
+HATR_BSQ1,"Búsqueda de empleo: a través de ofertas de trabajo en el periódico, internet,...",A,T2SINO,145,0,94,0,0,,239,2.081337629539319,Máster
+HATR_BSQ2,Búsqueda de empleo: a través de servicios de empleo públicos,A,T2SINO,145,0,94,0,0,,239,2.081337629539319,Máster
+HATR_BSQ3,"Búsqueda de empleo: a través de los servicios de empleo de la universidad (bolsa de trabajo, asociaciones de exalumnos, …)",A,T2SINO,145,0,94,0,0,,239,2.081337629539319,Máster
+HATR_BSQ4,Búsqueda de empleo: a través de empresas de trabajo temporal,A,T2SINO,145,0,94,0,0,,239,2.081337629539319,Máster
+HATR_BSQ5,Búsqueda de empleo: a través de una bolsa de empleo,A,T2SINO,145,0,94,0,0,,239,2.081337629539319,Máster
+HATR_BSQ6,"Búsqueda de empleo: contactó con el empleador por iniciativa propia o utilizó contactos personales (familia, amigos)",A,T2SINO,145,0,94,0,0,,239,2.081337629539319,Máster
+HATR_BSQ7,Búsqueda de empleo: el empleador se puso en contacto con él,A,T2SINO,145,0,94,0,0,,239,2.081337629539319,Máster
+HATR_BSQ8,Búsqueda de empleo: continuó con las prácticas en empresas/ instituciones que realizó durante la carrera,A,T2SINO,145,0,94,0,0,,239,2.081337629539319,Máster
+HATR_BSQ9,Búsqueda de empleo: preparó unas oposiciones,A,T2SINO,145,0,94,0,0,,239,2.081337629539319,Máster
+HATR_BSQ10,Búsqueda de empleo: montó su propio negocio,A,T2SINO,145,0,94,0,0,,239,2.081337629539319,Máster
+HATR_BSQ11,Búsqueda de empleo: de otra forma,A,T2SINO,145,0,94,0,0,,239,2.081337629539319,Máster
+P_CONTI,Continúa en su primer empleo,A,T2SINO,145,0,0,0,0,,145,1.2627362187581643,Máster
+PR_PAIS,País en el que desempeñaba su primer empleo,A,T1PAIS,145,0,0,0,0,,145,1.2627362187581643,Máster
+PR_OCU,Ocupación que desempeñaba en su primer puesto de trabajo,A,TOcupac,145,0,14,0,0,,159,1.3846555778106766,Máster
+PR_SIT_PR,Situación profesional de su primer empleo,A,TStProf,145,0,0,0,0,,145,1.2627362187581643,Máster
+PR_JOR,Tipo de jornada de trabajo de su primer empleo,A,TJornad,145,0,0,0,0,,145,1.2627362187581643,Máster
+PR_NIVEL,Nivel de formación más apropiado para realizar su primer empleo,A,TNivEst,145,0,108,0,0,,253,2.203256988591831,Máster
+PR_AREA,Área de estudio más apropiada para su primer empleo,A,TAreEst,145,0,109,0,0,,254,2.2119655142384396,Máster
+PR_CONOC,Se hacía uso en su primer empleo de los conocimientos y habilidades adquiridos en estos estudios,A,T2SINO,145,0,131,0,0,,276,2.403553078463816,Máster
+PR_SUELDO,Sueldo mensual neto del primer trabajo o de su empleo actual en el momento en el que empezó,A,TSUELDO,145,0,542,0,0,,687,5.982757119219716,Máster
+HATR_TIEMP,Tiempo que ha estado trabajando desde que terminó los estudios,A,T3TIEMP,145,0,4,0,0,,149,1.2975703213445964,Máster
+HATR_NUM,Número de empleadores distintos que ha tenido,A,TNmEmpl,145,0,2,0,0,,147,1.2801532700513802,Máster
+HATR_E27,Cree que el título universitario le ha servido para encontrar trabajo,A,T2SINO,145,0,66,0,0,,211,1.8374989114342943,Máster
+NOTRAB_BUS,Ha buscado empleo alguna vez,A,T2SINO,11338,0,2,0,0,,11340,98.75468083253504,Máster
+NOTRAB_BUSM,Momento en el que empezó a buscar trabajo,A,T1MOBUT,11378,0,2,0,0,,11380,99.10302185839937,Máster
+NOTRAB_BUST,Tiempo que lleva buscando trabajo,A,T1TIEMP,11378,0,3,0,0,,11381,99.11173038404598,Máster
+NOTRAB_BSQ1,"Búsqueda de empleo: a través de ofertas de trabajo en el periódico,  internet…",A,T2SINO,11378,0,0,0,0,,11378,99.08560480710615,Máster
+NOTRAB_BSQ2,Búsqueda de empleo: a través de los servicios públicos de empleo,A,T2SINO,11378,0,0,0,0,,11378,99.08560480710615,Máster
+NOTRAB_BSQ3,"Búsqueda de empleo: a través de los servicios de empleo de la universidad (bolsa de trabajo, asociaciones de exalumnos, ...)",A,T2SINO,11378,0,0,0,0,,11378,99.08560480710615,Máster
+NOTRAB_BSQ4,Búsqueda de empleo: a través de empresas de trabajo temporal,A,T2SINO,11378,0,0,0,0,,11378,99.08560480710615,Máster
+NOTRAB_BSQ5,Búsqueda de empleo: a través de una bolsa de empleo,A,T2SINO,11378,0,0,0,0,,11378,99.08560480710615,Máster
+NOTRAB_BSQ6,"Búsqueda de empleo: buscando ayuda entre profesionales conocidos del sector o contactos personales (familia, amigos)",A,T2SINO,11378,0,0,0,0,,11378,99.08560480710615,Máster
+NOTRAB_BSQ7,Búsqueda de empleo: contactando directamente con las empresas,A,T2SINO,11378,0,0,0,0,,11378,99.08560480710615,Máster
+NOTRAB_BSQ8,Búsqueda de empleo: esta preparando o preparó unas oposiciones,A,T2SINO,11378,0,0,0,0,,11378,99.08560480710615,Máster
+NOTRAB_BSQ9,Búsqueda de empleo: buscando equipamiento para establecer su propio negocio,A,T2SINO,11378,0,0,0,0,,11378,99.08560480710615,Máster
+NOTRAB_BSQ10,Búsqueda de empleo: otra forma,A,T2SINO,11378,0,0,0,0,,11378,99.08560480710615,Máster
+NOTRAB_DIF1,Dificultades para encontrar empleo: carencias en la formación universitaria recibida,A,TIMPORT,11378,0,5,0,0,,11383,99.12914743533919,Máster
+NOTRAB_DIF2,"Dificultades para encontrar empleo: actividades personales que impiden trabajar (seguir estudiando, familia, otras...)",A,TIMPORT,11378,0,3,0,0,,11381,99.11173038404598,Máster
+NOTRAB_DIF3,Dificultades para encontrar empleo: falta de experiencia profesional ,A,TIMPORT,11378,0,5,0,0,,11383,99.12914743533919,Máster
+NOTRAB_DIF4,"Dificultades para encontrar empleo: exigencia de tener un trabajo acorde con sus expectativas económicas, profesionales,... ",A,TIMPORT,11378,0,5,0,0,,11383,99.12914743533919,Máster
+NOTRAB_DIF5,Dificultades para encontrar empleo: falta de conocimientos de idiomas,A,TIMPORT,11378,0,6,0,0,,11384,99.1378559609858,Máster
+NOTRAB_DIF6,Dificultades para encontrar empleo: falta de conocimientos informáticos,A,TIMPORT,11378,0,8,0,0,,11386,99.15527301227903,Máster
+RECHA_TR,Ha rechazado algún trabajo por considerarlo poco adecuado desde que se ha titulado,A,T2SINO,0,0,25,0,0,,25,0.21771314116520074,Máster
+RECHA_M1,Motivo de rechazarlo: no le permitía continuar estudiando,A,T2SINO,6025,0,14,0,0,,6039,52.59078637986588,Máster
+RECHA_M2,Motivo de rechazarlo: el horario de trabajo era incompatible con obligaciones personales o familiares,A,T2SINO,6025,0,14,0,0,,6039,52.59078637986588,Máster
+RECHA_M3,Motivo de rechazarlo: aceptarlo implicaba cambiar de lugar de residencia,A,T2SINO,6025,0,14,0,0,,6039,52.59078637986588,Máster
+RECHA_M4,Motivo de rechazarlo: el trayecto entre el domicilio y el puesto de trabajo no estaba a una distancia razonable,A,T2SINO,6025,0,14,0,0,,6039,52.59078637986588,Máster
+RECHA_M5,Motivo de rechazarlo: consideraba que no estaba adecuadamente remunerado,A,T2SINO,6025,0,14,0,0,,6039,52.59078637986588,Máster
+RECHA_M6,Motivo de rechazarlo: el nivel del puesto de trabajo no estaba acorde con las habilidades y conocimientos,A,T2SINO,6025,0,14,0,0,,6039,52.59078637986588,Máster
+RECHA_M7,Motivo de rechazarlo: tenía otra oferta de trabajo / ya estaba trabajando,A,T2SINO,6025,0,14,0,0,,6039,52.59078637986588,Máster
+RECHA_M8,Motivo de rechazarlo: estaba preparando oposiciones,A,T2SINO,6025,0,14,0,0,,6039,52.59078637986588,Máster
+RECHA_M9,Motivo de rechazarlo: otros motivos,A,T2SINO,6025,0,14,0,0,,6039,52.59078637986588,Máster
+HO_F1,Estado civil,A,TESTCIV,0,0,59,0,0,,59,0.5138030131498738,Máster
+HO_PAREJ,Convive en pareja,A,T2SINO,0,0,95,0,0,,95,0.8273099364277627,Máster
+HO_NPER,Número de personas que viven en el hogar (incluido el entrevistado),A,TNPER,0,0,110,0,0,,110,0.9579378211268832,Máster
+HO_NPER_TR,Número de personas que viven en el hogar y estan trabajando actualmente (incluido el entrevistado),A,TNPER,0,0,370,0,0,,370,3.222154489244971,Máster
+HO_TIPO,Tipo de hogar,A,TTIPO,0,0,85,0,0,,85,0.7402246799616824,Máster
+ALSSM15,Afiliado a la Seguridad Social en algún día de Marzo de 2015,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+COTIZ15,Cotización a la SS en marzo de 2015 (cuenta propia o ajena),A,TCOTIZ,4088,0,0,0,0,,4088,35.60045284333363,Máster
+DIAS15,Días cotizados a la SS en marzo de 2015,N,,0,4088,0,0,0,,4088,35.60045284333363,Máster
+BCOTC15,Base de cotización a la SS en marzo de 2015 de los empleados por cuenta ajena (Quintiles). Las bases de cotización se han calculado prorrateando las correspondientes a contratos con duración inferior a 31 días. Los límites inferiores y medianas de cada quintil se pueden consultar en la tabla 13.15 de cifras absolutas de la publicación de la encuesta en la página web del INE.,A,TQuintl,4620,0,39,0,0,,4659,40.57302098754681,Máster
+ALSSM16,Afiliado a la Seguridad Social en algún día de Marzo de 2016,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+COTIZ16,Cotización a la SS en marzo de 2016 (cuenta propia o ajena),A,TCOTIZ,3152,0,0,0,0,,3152,27.449272838108506,Máster
+DIAS16,Días cotizados a la SS en marzo de 2016,N,,0,3152,0,0,0,,3152,27.449272838108506,Máster
+BCOTC16,Base de cotización a la SS en marzo de 2016 de los empleados por cuenta ajena (Quintiles). Las bases de cotización se han calculado prorrateando las correspondientes a contratos con duración inferior a 31 días. Los límites inferiores y medianas de cada quintil se pueden consultar en la tabla 13.15 de cifras absolutas de la publicación de la encuesta en la página web del INE.,A,TQuintl,3714,0,49,0,0,,3763,32.77018200818602,Máster
+ALSSM17,Afiliado a la Seguridad Social en algún día de Marzo de 2017,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+COTIZ17,Cotización a la SS en marzo de 2017 (cuenta propia o ajena),A,TCOTIZ,2616,0,0,0,0,,2616,22.781503091526606,Máster
+DIAS17,Días cotizados a la SS en marzo de 2017,N,,0,2616,0,0,0,,2616,22.781503091526606,Máster
+BCOTC17,Base de cotización a la SS en marzo de 2017 de los empleados por cuenta ajena (Quintiles). Las bases de cotización se han calculado prorrateando las correspondientes a contratos con duración inferior a 31 días. Los límites inferiores y medianas de cada quintil se pueden consultar en la tabla 13.15 de cifras absolutas de la publicación de la encuesta en la página web del INE.,A,TQuintl,3179,0,27,0,0,,3206,27.919533223025343,Máster
+ALSSM18,Afiliado a la Seguridad Social en algún día de Marzo de 2018,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+COTIZ18,Cotización a la SS en marzo de 2018 (cuenta propia o ajena),A,TCOTIZ,2310,0,0,0,0,,2310,20.116694243664547,Máster
+DIAS18,Días cotizados a la SS en marzo de 2018,N,,0,2310,0,0,0,,2310,20.116694243664547,Máster
+BCOTC18,Base de cotización a la SS en marzo de 2018 de los empleados por cuenta ajena (Quintiles). Las bases de cotización se han calculado prorrateando las correspondientes a contratos con duración inferior a 31 días. Los límites inferiores y medianas de cada quintil se pueden consultar en la tabla 13.15 de cifras absolutas de la publicación de la encuesta en la página web del INE.,A,TQuintl,2895,0,17,0,0,,2912,25.359226682922582,Máster
+ALSSM19,Afiliado a la Seguridad Social en algún día de Marzo de 2019,A,T1SINO,0,0,0,0,0,,0,0.0,Máster
+COTIZ19,Cotización a la SS en marzo de 2019 (cuenta propia o ajena),A,TCOTIZ,2252,0,0,0,0,,2252,19.611599756161283,Máster
+DIAS19,Días cotizados a la SS en marzo de 2019,N,,0,2252,0,0,0,,2252,19.611599756161283,Máster
+BCOTC19,Base de cotización a la SS en marzo de 2019 de los empleados por cuenta ajena (Quintiles). Las bases de cotización se han calculado prorrateando las correspondientes a contratos con duración inferior a 31 días. Los límites inferiores y medianas de cada quintil se pueden consultar en la tabla 13.15 de cifras absolutas de la publicación de la encuesta en la página web del INE.,A,TQuintl,2846,0,16,0,0,,2862,24.92380040059218,Máster
+N_CURS,Número de cursos de formación del SEPE realizados desde que acabó la carrera,A,TNuCurs,0,0,0,0,0,,0,0.0,Máster
+DENCUR1,Denominación del primer curso de formación del SEPE realizado desde que acabó la carrera,A,TDsCurs,11051,0,1,0,0,,11052,96.24662544631194,Máster
+DURCUR1,Duración del primer curso de formación del SEPE realizado desde que acabó la carrera,A,TDrCurs,11051,0,0,0,0,,11051,96.23791692066533,Máster
+RESCUR1,Resultado del primer curso de formación del SEPE realizado desde que acabó la carrera,A,TReCurs,11051,0,0,0,0,,11051,96.23791692066533,Máster
+ANHCUR1,Año de finalización del primer curso de formación del SEPE realizado desde que acabó la carrera,A,TAnCurs,11051,0,0,0,0,,11051,96.23791692066533,Máster
+DENCUR2,Denominación del segundo curso de formación del SEPE realizado desde que acabó la carrera,A,TDsCurs,11384,0,1,0,0,,11385,99.14656448663241,Máster
+DURCUR2,Duración del segundo curso de formación del SEPE realizado desde que acabó la carrera,A,TDrCurs,11384,0,0,0,0,,11384,99.1378559609858,Máster
+RESCUR2,Resultado del segundo curso de formación del SEPE realizado desde que acabó la carrera,A,TReCurs,11384,0,0,0,0,,11384,99.1378559609858,Máster
+ANHCUR2,Año de finalización del segundo curso de formación del SEPE realizado desde que acabó la carrera,A,TAnCurs,11384,0,0,0,0,,11384,99.1378559609858,Máster
+DENCUR3,Denominación del tercer curso de formación del SEPE realizado desde que acabó la carrera,A,TDsCurs,11460,0,0,0,0,,11460,99.79970391012802,Máster
+DURCUR3,Duración del tercer curso de formación del SEPE realizado desde que acabó la carrera,A,TDrCurs,11460,0,0,0,0,,11460,99.79970391012802,Máster
+RESCUR3,Resultado del tercer curso de formación del SEPE realizado desde que acabó la carrera,A,TReCurs,11460,0,0,0,0,,11460,99.79970391012802,Máster
+ANHCUR3,Año de finalización del tercer curso de formación del SEPE realizado desde que acabó la carrera,A,TAnCurs,11460,0,0,0,0,,11460,99.79970391012802,Máster
+DENCUR4,Denominación del cuarto curso de formación del SEPE realizado desde que acabó la carrera,A,TDsCurs,11480,0,0,0,0,,11480,99.97387442306017,Máster
+DURCUR4,Duración del cuarto curso de formación del SEPE realizado desde que acabó la carrera,A,TDrCurs,11480,0,0,0,0,,11480,99.97387442306017,Máster
+RESCUR4,Resultado del cuarto curso de formación del SEPE realizado desde que acabó la carrera,A,TReCurs,11480,0,0,0,0,,11480,99.97387442306017,Máster
+ANHCUR4,Año de finalización del cuarto curso de formación del SEPE realizado desde que acabó la carrera,A,TAnCurs,11480,0,0,0,0,,11480,99.97387442306017,Máster
+FACTOR,Factor de elevación (seis decimales ),N,,0,0,0,0,0,,0,0.0,Máster

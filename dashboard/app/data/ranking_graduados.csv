@@ -1,0 +1,98 @@
+posicion,variable,descripcion,tipo,familia,bloque,niveles,eta2,cramer_v,perm_imp,fuerza,seleccionada
+1,JORNADA,Tipo de jornada de trabajo actual,Puesto actual,Jornada,BLOQUE D,2,0.22307774410111014,0.6225476597128498,0.21095845131300248,100.0,True
+2,TRABOC,Ocupación que desempeña en el puesto de trabajo actual,Puesto actual,Ocupación,BLOQUE D,63,0.1611959103733157,0.21796504154061644,0.03298554432731163,40.96926400473486,False
+3,TITU,Titulación,Formación y perfil,Qué se estudió,BLOQUE A,101,0.1634850388884338,0.20487878531455248,0.10596554851360573,52.142130739538985,False
+4,TR_D19,Nivel de formación más apropiado para realizar el trabajo actual,Puesto actual,Nivel exigido,BLOQUE D,8,0.10721090513018006,0.15739920790115589,0.028591529860435755,28.96537283974184,False
+5,PR_OCU,Ocupación que desempeñaba en su primer puesto de trabajo,Trayectoria laboral,Ocupación,BLOQUE E,63,0.1377840568211185,0.1827028784913319,0.007820073703450475,31.606526210356744,False
+6,LUG_TRAB_PAIS,País de trabajo actual,Puesto actual,País,BLOQUE D,12,0.07032077069847376,0.14408688584283424,0.03062522654245134,23.061629257654985,False
+7,TR_CNAE,Actividad principal del establecimiento o local donde trabaja actual,Puesto actual,Sector,BLOQUE D,32,0.08198210690071916,0.1540392205634966,0.011469544193161318,22.31023327784685,False
+8,PR_JOR,Tipo de jornada de trabajo de su primer empleo,Trayectoria laboral,Jornada,BLOQUE E,2,0.09185056022899363,0.32231619690503954,0.0012864057036942322,31.185922325977,False
+9,TR_TAM,Número de personas trabajando en la empresa donde trabaja actualmente,Puesto actual,Tamaño de empresa,BLOQUE D,7,0.07708858121988404,0.14145707464315196,0.02611040730943326,23.218716412054597,False
+10,SIT_PRO,Situación profesional actual,Puesto actual,Situación profesional,BLOQUE D,6,0.06859402669299519,0.1484746486574872,0.030333095821349965,22.992387550791978,False
+11,SEXO,Sexo,Formación y perfil,SEXO,BLOQUE A,2,0.04142229691457455,0.20894479889596787,0.01455474189774536,19.676915979962885,True
+12,TR_D23,Ha intentado conseguir otro trabajo remunerado en las últimas cuatro semanas,Percepción o consecuencia,TR_D23,BLOQUE D,4,0.06029552778546954,0.15748562214376385,0.014051312857540632,19.662196707118184,False
+13,LUG_RES_PAIS,País de residencia actual,Formación y perfil,País,BLOQUE A,11,0.06881357956677436,0.14063103407267402,0.010892602185645861,19.53344729595373,False
+14,AMBITO,Ámbito de estudio,Formación y perfil,Qué se estudió,BLOQUE A,32,0.14186396656895695,0.19047888316937472,0.00033852798299333076,31.45036803247356,False
+15,PR_NIVEL,Nivel de formación más apropiado para realizar su primer empleo,Trayectoria laboral,Nivel exigido,BLOQUE E,8,0.07577067871342369,0.12150146814592135,0.0017576755218123297,18.10534694756283,False
+16,TR_D22_3,Factores para conseguir trabajo: conocer idiomas,Percepción o consecuencia,TR_D22_3,BLOQUE D,7,0.04725266396729555,0.11708021690066188,0.00980305286898267,14.878563158912158,False
+17,MOV_C7,Se ha planteado vivir fuera de España,Percepción o consecuencia,MOV_C7,BLOQUE C,6,0.06749699194625236,0.14314101419603223,0.0005710061241796238,17.840204423868787,False
+18,TR_ANIO,Año en el que empezó a trabajar en este último empleo,Puesto actual,Antigüedad,BLOQUE D,46,0.0404929639705639,0.11243664904295746,0.012855026352755622,14.102103508579642,False
+19,EST_B11_1,Otros estudios: Grado / Diplomatura / Licenciatura o equivalente,Formación y perfil,EST_B11_1,BLOQUE B,2,0.01643565888492793,0.15690841706979622,0.0039061975869436882,11.474522288046412,False
+20,PR_SIT_PR,Situación profesional de su primer empleo,Trayectoria laboral,Situación profesional,BLOQUE E,6,0.058842257733818015,0.12038383469254171,0.0011289154329608975,15.416630414980808,False
+21,OCU_GRUPO,"Gran grupo de ocupación actual (CNO, 1.er dígito de TRABOC)",Puesto actual,Ocupación,D (deriv,11,0.07938402698910518,0.14215160836787186,9.210023283279245e-05,19.487773898242907,False
+22,HATR_TIEMP,Tiempo que ha estado trabajando desde que terminó los estudios,Trayectoria laboral,HATR_TIEMP,BLOQUE E,6,0.03484811842922364,0.09890772575126278,0.0038660071668787654,11.113893162199203,False
+23,SAT2,Si tuviese que empezar volvería a estudiar la misma titulación,Percepción o consecuencia,SAT2,BLOQUE B,4,0.03094959585839463,0.11166800776287,0.002394015678051059,10.981998742517044,False
+24,HATR_BSQ9,Búsqueda de empleo: preparó unas oposiciones,Trayectoria laboral,HATR_BSQ9,BLOQUE E,3,0.016288502063271038,0.13666270528002544,0.003632365821235245,10.32524080443561,False
+25,NIV_ID1,Nivel del idioma 1,Formación y perfil,Idiomas,BLOQUE B,5,0.03032085435389309,0.09202539626581992,0.004130009941733542,10.110619244209538,False
+26,HO_TIPO,Tipo de hogar,Formación y perfil,HO_TIPO,BLOQUE F,9,0.03541015752836918,0.08146911286852744,0.0033208956342991314,10.178020136032293,False
+27,TR_D22_1,Factores para conseguir trabajo: los conocimientos teóricos,Percepción o consecuencia,TR_D22_1,BLOQUE D,7,0.0414953755836317,0.11446250363812636,0.0001741424330143626,12.356666041083903,False
+28,HATR_E11,Tiempo transcurrido desde que finalizó estos estudios hasta que empezó a trabajar,Trayectoria laboral,HATR_E11,BLOQUE E,8,0.027685022894450073,0.07555479933556299,0.012466619356317599,10.15212795806779,False
+29,ANTIG,Antigüedad en el empleo actual (derivada de TR_ANIO),Puesto actual,Antigüedad,D (deriv,6,0.03323343401607026,0.10317087826823648,0.0004955807154365388,10.56832544718634,False
+30,SAT1,Si tuviese que empezar volvería a cursar estudios universitarios,Percepción o consecuencia,SAT1,BLOQUE B,3,0.02495227359263863,0.12159945884046491,0.0003853643649132099,10.30022935464448,False
+31,TRAC_D9,Actualmente trabaja en más de un empleo,Puesto actual,TRAC_D9,BLOQUE D,3,0.014094341223168327,0.12356961166910593,0.0005303254436210547,8.806179544583049,False
+32,TR_D22_6,"Factores para conseguir trabajo: la capacidad de gestión, planificación y emprendimiento",Percepción o consecuencia,TR_D22_6,BLOQUE D,7,0.014983467480536361,0.08679664278474322,0.003382249411006538,7.42071598172512,False
+33,HATR_NUM,Número de empleadores distintos que ha tenido,Trayectoria laboral,HATR_NUM,BLOQUE E,13,0.028545431011622102,0.08786546362866123,0.0005578246033617063,9.058152617341756,False
+34,PR_AREA,Área de estudio más apropiada para su primer empleo,Trayectoria laboral,PR_AREA,BLOQUE E,5,0.03414476500107322,0.09968141604646533,0.00013866389384886713,10.461267015827648,False
+35,RAMA,Rama de conocimiento de la titulación,Formación y perfil,Qué se estudió,BLOQUE A,5,0.06993482101339188,0.14110051297477003,-6.423308814396123e-05,17.99484745901498,True
+36,EST_B1,Disfrutó de alguna beca durante sus estudios,Formación y perfil,EST_B1,BLOQUE B,3,0.014729436665627538,0.09586004851989648,0.0005514253061565666,7.420747592570281,False
+37,TR_D21,Se hace uso en el trabajo actual de los conocimientos y habilidades adquiridos en estos estudios,Puesto actual,TR_D21,BLOQUE D,3,0.0329110552226648,0.14126289167754102,0.0,12.481424695551018,False
+38,T_UNIV,Tipo de Universidad,Formación y perfil,T_UNIV,BLOQUE A,4,0.011890593896704105,0.0725503252741559,0.0032966633498474063,6.1822441713637994,False
+39,TIC,Capacidad para usar el ordenador u otros dispositivos informáticos,Formación y perfil,TIC,BLOQUE B,4,0.027999238346857802,0.10161903256624683,7.228564494551892e-05,9.636231571719213,True
+40,HATR_E27,Cree que el título universitario le ha servido para encontrar trabajo,Percepción o consecuencia,HATR_E27,BLOQUE E,3,0.024261705101790043,0.13254893881860652,1.7533113779916176e-05,10.725193341686369,False
+41,TIPOACREIDI1,Nivel máximo acreditación para idioma 1,Formación y perfil,Idiomas,BLOQUE B,8,0.01975481281029201,0.06856637117356755,0.0011264430312110663,6.801124137482752,False
+42,PR_CONOC,Se hacía uso en su primer empleo de los conocimientos y habilidades adquiridos en estos estudios,Trayectoria laboral,PR_CONOC,BLOQUE E,3,0.03201781082404909,0.1319083768650564,0.0,11.847079132492162,False
+43,TR_D20,Área de estudio más apropiada para el trabajo actual,Puesto actual,TR_D20,BLOQUE D,5,0.02921195842637836,0.10373445348947145,2.07761764665082e-05,9.922569871219308,False
+44,HO_F1,Estado civil,Formación y perfil,HO_F1,BLOQUE F,6,0.014785969383695474,0.055923549624277515,0.001315880537342995,5.411648888260304,False
+45,EST_M1,Realizó parte de sus estudios en el extranjero,Formación y perfil,EST_M1,BLOQUE B,3,0.010989925863411965,0.08371049386872445,0.0006329022954506269,6.2243175136263345,False
+46,TR_D22_2,Factores para conseguir trabajo: las habilidades prácticas,Percepción o consecuencia,TR_D22_2,BLOQUE D,7,0.019904477678338695,0.09443503695660761,7.883860222293593e-05,8.043053787395593,False
+47,EDAD,Grupo de edad (a 31-dic-2019),Formación y perfil,EDAD,BLOQUE A,3,0.01400000526063605,0.09491373834639774,0.00020663359686901028,7.206603617312761,True
+48,HL_E2,Meses de prácticas,Trayectoria laboral,HL_E2,BLOQUE E,7,0.018777228349415642,0.05832567569172961,0.00045840747156933315,6.00117130656374,False
+49,TR_D22_5,"Factores para conseguir trabajo: las competencias personales y sociales: personalidad, habilidades sociales, comunicación, capacidad de trabajar en grupo",Percepción o consecuencia,TR_D22_5,BLOQUE D,7,0.006632270789214023,0.07867948248740594,0.0008644096261463952,5.340378713843464,False
+50,HL_E3,Ha tenido algún trabajo remunerado durante la realización de los estudios,Trayectoria laboral,HL_E3,BLOQUE E,2,0.006290464054323541,0.09591145737767974,0.00029460795071309387,6.1219294796398955,False
+51,HO_NPER,Número de personas que viven en el hogar (incluido el entrevistado),Formación y perfil,HO_NPER,BLOQUE F,7,0.020592124899867947,0.061068941179017344,0.00011931244205018454,6.36566550873751,False
+52,EST2_NC,Estudios en curso,Formación y perfil,EST2_NC,BLOQUE B,10,0.006107691036285834,0.05213154203622847,0.002321711236733026,4.0707926549090505,False
+53,EST_B11_5,"Otros estudios: Ciclos Formativos de grado superior (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Superior",Formación y perfil,EST_B11_5,BLOQUE B,2,0.008934063070158316,0.09921811644200862,2.9871478556930953e-05,6.652167672370343,False
+54,TR_D22_4,Factores para conseguir trabajo: la formación o el dominio de la informática y de las tecnologías de la información y la comunicación,Percepción o consecuencia,TR_D22_4,BLOQUE D,7,0.02844795877702133,0.10480536681190103,-0.0002920269030532441,9.816324089474481,False
+55,HO_NPER_TR,Número de personas que viven en el hogar y estan trabajando actualmente (incluido el entrevistado),Percepción o consecuencia,HO_NPER_TR,BLOQUE F,7,0.012235504818637666,0.04661452888279917,0.00037465742838746485,4.3833878257979935,False
+56,ESTUDIOS_PADRE,Nivel de formación máximo alcanzado por el padre,Formación y perfil,Estudios de los padres,BLOQUE A,8,0.018767592427607394,0.05997798072774571,5.104550328571822e-05,6.023834674588347,False
+57,HO_PAREJ,Convive en pareja,Formación y perfil,HO_PAREJ,BLOQUE F,3,0.011278295786491643,0.07924699564830019,5.129316286639485e-05,5.9365166599341626,False
+58,IDIOMAS,Nº de idiomas que habla (sin contar los maternos),Formación y perfil,Idiomas,BLOQUE B,7,0.009724171822315997,0.05325368651799918,0.00025439494888732095,4.3446132310784265,False
+59,IDI_MT1,Idioma materno 1,Formación y perfil,IDI_MT1,BLOQUE B,15,0.003258012303435587,0.04503193957266244,0.0012370192729558582,3.0934520438739495,False
+60,ESTUDIOS_MADRE,Nivel de formación máximo alcanzado por la madre,Formación y perfil,Estudios de los padres,BLOQUE A,8,0.011409135726843767,0.04842012434053849,0.000203636702536647,4.329562791122886,False
+61,MOV_IN,Movilidad a otra provincia dentro de España tras finalizar los estudios,Percepción o consecuencia,MOV_IN,BLOQUE C,4,0.002837396191669339,0.04381008250325335,0.0013118109467217254,2.976996938000094,False
+62,P_CONTI,Continúa en su primer empleo,Trayectoria laboral,P_CONTI,BLOQUE E,2,0.00911959509492144,0.11220540026610445,0.0,7.37055442908998,False
+63,HL_E1,"Ha realizado prácticas en empresas, instituciones o similares",Trayectoria laboral,HL_E1,BLOQUE E,4,0.013557991438542638,0.0722795169084508,2.0429391413057107e-05,5.899220161826064,False
+64,IDIOMA1,Idioma 1,Formación y perfil,IDIOMA1,BLOQUE B,17,0.006441766167927909,0.04134569741681806,0.0005094891989060046,3.2568533047494777,False
+65,HATR_BSQ4,Búsqueda de empleo: a través de empresas de trabajo temporal,Trayectoria laboral,HATR_BSQ4,BLOQUE E,3,0.006329073666968776,0.057328886607647504,0.00015675038685467046,4.0400730279006485,False
+66,RECHA_TR,Ha rechazado algún trabajo por considerarlo poco adecuado desde que se ha titulado,Percepción o consecuencia,RECHA_TR,BLOQUE E,3,0.0018765504610424033,0.03674959405182365,0.001831201853982889,2.5374485262693898,False
+67,PR_PAIS,País en el que desempeñaba su primer empleo,Trayectoria laboral,País,BLOQUE E,12,0.023059249182640462,0.08267329508264223,-4.919009999448942e-05,7.86446107146955,False
+68,HATR_BSQ6,"Búsqueda de empleo: contactó con el empleador por iniciativa propia o utilizó contactos personales (familia, amigos)",Trayectoria laboral,HATR_BSQ6,BLOQUE E,3,0.011816746831309621,0.08798703351953387,-6.360991601200849e-06,6.475836244706944,False
+69,EST_MES,Realizó parte de sus estudios en otra universidad española,Formación y perfil,EST_MES,BLOQUE B,3,0.005334246555283584,0.05659210803829684,7.661583075743716e-05,3.839309619759453,False
+70,HATR_BSQ10,Búsqueda de empleo: montó su propio negocio,Trayectoria laboral,HATR_BSQ10,BLOQUE E,3,0.0017275300511130354,0.08037506896200589,3.4952120462561354e-05,4.567214873972083,False
+71,N_CURS,Número de cursos de formación del SEPE realizados desde que acabó la carrera,Trayectoria laboral,N_CURS,VARIABLE,5,0.0072618721036348255,0.04619602718848233,5.595551729303816e-05,3.567438280360482,False
+72,EST_B38_4,Ha realizado otros cursos de Formación Ocupacional de los Servicios Públicos de Empleo,Formación y perfil,EST_B38_4,BLOQUE B,2,0.00556778960019233,0.07609932687226627,1.7309433629708604e-05,4.9093190735832986,False
+73,EST_B38_7,Ha realizado otros estudios no reglados,Formación y perfil,EST_B38_7,BLOQUE B,2,0.004925070325785708,0.07062308888062825,2.7439528637457355e-05,4.521665027965514,False
+74,HATR_BSQ3,"Búsqueda de empleo: a través de los servicios de empleo de la universidad (bolsa de trabajo, asociaciones de exalumnos, …)",Trayectoria laboral,HATR_BSQ3,BLOQUE E,3,0.002948910650153902,0.04458169689287803,7.977398909961297e-05,2.8403019090086103,False
+75,HATR_BSQ5,Búsqueda de empleo: a través de una bolsa de empleo,Trayectoria laboral,HATR_BSQ5,BLOQUE E,3,0.0001601513553024514,0.04862013886883583,0.00025104966652994554,2.6668873929229298,False
+76,HATR_E12,Momento en el que empezó a buscar trabajo,Trayectoria laboral,HATR_E12,BLOQUE E,4,0.010650943301287685,0.06950566986626855,-1.2550136247291288e-05,5.3111029267787,False
+77,EST_B8,Motivo principal por el que ha realizado sus estudios,Formación y perfil,EST_B8,BLOQUE B,4,0.0015512208703083452,0.028617457145427266,0.00044109680001080953,1.8337646772998868,False
+78,NACIO,Nacionalidad,Formación y perfil,NACIO,BLOQUE A,3,0.000925963376156802,0.03229382233549598,0.00011152237627873318,1.8851051965662569,False
+79,EST_B38_3,Ha realizado cursos conducentes a Certificado de Profesionalidad Nivel 3,Formación y perfil,EST_B38_3,BLOQUE B,2,0.002206870403085426,0.047573084165318656,0.0,2.876986849145782,False
+80,ACREIDI1,Tiene acreditación oficial para idioma 1,Formación y perfil,Idiomas,BLOQUE B,4,0.0017546565207133824,0.04191698240137369,0.0,2.5065678533225655,False
+81,EST_B38_1,Ha realizado cursos conducentes a Certificado de Profesionalidad Nivel 1,Formación y perfil,EST_B38_1,BLOQUE B,2,0.0018107867248635667,0.040951891550488846,0.0,2.4632808256656356,False
+82,MVFUERA,Ha vivido fuera de España desde que se ha titulado / Ha vivido en otro país distinto del que reside actualmente/ Ha vivido en otro país distinto del que era su residencia antes de comenzar sus estudios,Percepción o consecuencia,MVFUERA,BLOQUE C,3,0.00032329521793517113,0.037576188543073305,1.7832311603432904e-05,2.063083765941243,False
+83,HATR_BSQ7,Búsqueda de empleo: el empleador se puso en contacto con él,Trayectoria laboral,HATR_BSQ7,BLOQUE E,3,0.00010664946774041617,0.028588824921359012,3.0103583651547305e-05,1.551436281538479,False
+84,HATR_BSQ2,Búsqueda de empleo: a través de servicios de empleo públicos,Trayectoria laboral,HATR_BSQ2,BLOQUE E,3,0.00035350783785192963,0.03583138353081808,0.0,1.9713577784151028,False
+85,HATR_BSQ1,"Búsqueda de empleo: a través de ofertas de trabajo en el periódico, internet,...",Trayectoria laboral,HATR_BSQ1,BLOQUE E,3,0.0,0.02388180826285642,3.0974867867739064e-05,1.2836080946307178,False
+86,EST_B38_6,Ha realizado cursos de informática,Formación y perfil,EST_B38_6,BLOQUE B,2,0.0007943876036419217,0.040714069301978954,-1.673775154456547e-05,2.2960271210419396,False
+87,EST_B11_7,No ha completado ninguno de los estudios anteriores,Formación y perfil,EST_B11_7,BLOQUE B,2,0.00015688183430484504,0.03169651006100071,4.186575425335626e-06,1.7212432224782488,False
+88,TITIDI,Tiene título de la Escuela Oficial de Idiomas,Formación y perfil,Idiomas,BLOQUE B,4,0.001172090685115923,0.040955460481145026,-0.00011538541826547344,2.3498029961854554,False
+89,EST_B38_5,Ha realizado cursos de idiomas,Formación y perfil,EST_B38_5,BLOQUE B,2,0.0007358254057220348,0.04068119861917893,-2.0954191529448662e-05,2.284850235634424,False
+90,EST_B11_6,"Otros estudios: Ciclos Formativos de grado medio (formación profesional, artes plásticas y diseño) o Enseñanzas Deportivas de Grado Medio",Formación y perfil,EST_B11_6,BLOQUE B,2,0.0008214002956039579,0.03236711721969836,-1.6816577487477335e-05,1.8531266353971219,False
+91,EST_B11_2,Otros estudios: Máster universitario,Formación y perfil,EST_B11_2,BLOQUE B,2,6.143530376978568e-05,0.028561135308440413,4.741178647155175e-06,1.539190082093782,False
+92,PAIS_NAC_MADRE,País de nacimiento de la madre,Formación y perfil,PAIS_NAC_MADRE,BLOQUE A,4,5.5965834780402623e-05,0.02386334317656307,1.0130667424473883e-05,1.2876885196424595,False
+93,EST_B38_2,Ha realizado cursos conducentes a Certificado de Profesionalidad Nivel 2,Formación y perfil,EST_B38_2,BLOQUE B,2,0.0005691664952992559,0.02161836182806349,0.0,1.2425686686567814,False
+94,HATR_BSQ11,Búsqueda de empleo: de otra forma,Trayectoria laboral,HATR_BSQ11,BLOQUE E,3,0.00021045369211591947,0.02088181610270887,0.0,1.1495309221345955,False
+95,HATR_BSQ8,Búsqueda de empleo: continuó con las prácticas en empresas/ instituciones que realizó durante la carrera,Trayectoria laboral,HATR_BSQ8,BLOQUE E,3,4.284141304955469e-05,0.025785373366115135,0.0,1.3870387472413683,False
+96,PAIS_NACI,País de nacimiento,Formación y perfil,PAIS_NACI,BLOQUE A,3,0.00023078484081240358,0.030331569030930598,-6.637299160960897e-05,1.648053497020354,False
+97,PAIS_NAC_PADRE,País de nacimiento del padre,Formación y perfil,PAIS_NAC_PADRE,BLOQUE A,4,2.5158415376314025e-05,0.024096345172345216,-9.680203871487159e-06,1.292430557845528,False

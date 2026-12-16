@@ -1,0 +1,36 @@
+# Despliegue en el VPS (sueldos.solvtic.tech). Comparte la red de Caddy con las demás apps.
+# Nombres únicos (eilu-*): en menudigital_default ya existen «web» y «db» de otro proyecto.
+name: eilu-sueldo
+services:
+  eilu-db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: eilu
+      POSTGRES_PASSWORD: ${EILU_DB_PASSWORD:?falta EILU_DB_PASSWORD en .env}
+      POSTGRES_DB: eilu
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U eilu -d eilu"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+    networks: [interna]
+  eilu-web:
+    build: ./app
+    environment:
+      DATABASE_URL: postgresql://eilu:${EILU_DB_PASSWORD}@eilu-db:5432/eilu
+    depends_on:
+      eilu-db:
+        condition: service_healthy
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+    networks: [interna, menudigital_default]   # sin «ports»: solo Caddy llega a la web
+volumes:
+  pgdata:
+networks:
+  interna:
+  menudigital_default:
+    external: true

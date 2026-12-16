@@ -1,0 +1,222 @@
+{
+ "bandas": [
+  "<700 €",
+  "700–999 €",
+  "1.000–1.499 €",
+  "1.500–1.999 €",
+  "2.000–2.499 €",
+  "2.500–2.999 €",
+  "≥3.000 €"
+ ],
+ "fuertes": [
+  "JORNADA",
+  "SEXO",
+  "RAMA",
+  "TIC",
+  "EDAD_G"
+ ],
+ "elegidos": [
+  "RAMA",
+  "TIC",
+  "EDAD_G"
+ ],
+ "opciones": {
+  "RAMA": [
+   "4",
+   "1"
+  ],
+  "TIC": [
+   "1",
+   "3"
+  ],
+  "EDAD_G": [
+   "J",
+   "M"
+  ]
+ },
+ "contexto": [],
+ "n_modelo": 12,
+ "umbral_fuerza": 14,
+ "colectivos": {
+  "graduados": {
+   "n_original": 31651,
+   "n_ocupados": 27124,
+   "n_analisis": 26385,
+   "n_nsnc": 739,
+   "n_no_ocupados": 4527,
+   "n_paro": 2438,
+   "n_inactivos": 2089,
+   "pct_nsnc_pond": 2.732758403089478,
+   "columnas": 299,
+   "n_candidatas": 97,
+   "n_excluidas": 202,
+   "motivos_exclusion": {
+    "no aplica a más de la mitad de los ocupados": 56,
+    "solo aplica a parados/inactivos, no a ocupados": 42,
+    "motivos de movilidad/rechazo: ramificación con muy pocos casos": 30,
+    "casi constante entre ocupados (≥98,5 % en una categoría)": 27,
+    "cursos SEPE: texto/muy disperso": 24,
+    "actividad en la SS: efecto mecánico (días/mes), no un factor del perfil": 10,
+    "base de cotización a la SS = sueldo medido por vía administrativa (fuga de información)": 10,
+    "identificador / metadato de la encuesta": 1,
+    "es la variable objetivo": 1,
+    "sueldo del primer empleo (es sueldo previo, no un factor explicativo)": 1
+   },
+   "r2_gbm": 0.576943980298111,
+   "auc_logit": 0.8135846847592509,
+   "pseudo_r2": 0.23074910809995297,
+   "variables": {
+    "JORNADA": {
+     "desc": "Tipo de jornada de trabajo actual",
+     "codigos": {
+      "1": "A tiempo parcial",
+      "2": "A tiempo completo"
+     },
+     "fuerza": 100.0,
+     "base": "JORNADA",
+     "fuerza_base": 100.0,
+     "posicion": 1
+    },
+    "SEXO": {
+     "desc": "Sexo",
+     "codigos": {
+      "1": "Hombre",
+      "2": "Mujer"
+     },
+     "fuerza": 19.676915979962885,
+     "base": "SEXO",
+     "fuerza_base": 19.676915979962885,
+     "posicion": 11
+    },
+    "RAMA": {
+     "desc": "Rama de conocimiento de la titulación",
+     "codigos": {
+      "1": "Artes y humanidades",
+      "2": "Ciencias",
+      "3": "Ciencias sociales y jurídicas",
+      "4": "Ingeniería y arquitectura",
+      "5": "Ciencias de la salud"
+     },
+     "fuerza": 17.99484745901498,
+     "base": "RAMA",
+     "fuerza_base": 17.99484745901498,
+     "posicion": 35
+    },
+    "TIC": {
+     "desc": "Capacidad para usar el ordenador u otros dispositivos informáticos",
+     "codigos": {
+      "1": "Básica",
+      "2": "Intermedia",
+      "3": "Avanzada",
+      "NSNC": "NS/NC"
+     },
+     "fuerza": 9.636231571719213,
+     "base": "TIC",
+     "fuerza_base": 9.636231571719213,
+     "posicion": 39
+    },
+    "EDAD_G": {
+     "desc": "Grupo de edad (a 31-dic-2019) (agrupado)",
+     "codigos": {
+      "J": "Menores de 30 años",
+      "M": "30 años o más"
+     },
+     "fuerza": 7.206603617312761,
+     "base": "EDAD",
+     "fuerza_base": 7.206603617312761,
+     "posicion": 47
+    }
+   }
+  },
+  "masteres": {
+   "n_original": 11483,
+   "n_ocupados": 10084,
+   "n_analisis": 9773,
+   "n_nsnc": 311,
+   "n_no_ocupados": 1399,
+   "n_paro": 783,
+   "n_inactivos": 616,
+   "pct_nsnc_pond": 3.134903279192097,
+   "columnas": 291,
+   "n_candidatas": 105,
+   "n_excluidas": 186,
+   "motivos_exclusion": {
+    "no aplica a más de la mitad de los ocupados": 55,
+    "solo aplica a parados/inactivos, no a ocupados": 42,
+    "motivos de movilidad/rechazo: ramificación con muy pocos casos": 30,
+    "casi constante entre ocupados (≥98,5 % en una categoría)": 20,
+    "cursos SEPE: texto/muy disperso": 16,
+    "actividad en la SS: efecto mecánico (días/mes), no un factor del perfil": 10,
+    "base de cotización a la SS = sueldo medido por vía administrativa (fuga de información)": 10,
+    "identificador / metadato de la encuesta": 1,
+    "es la variable objetivo": 1,
+    "sueldo del primer empleo (es sueldo previo, no un factor explicativo)": 1
+   },
+   "r2_gbm": 0.5307718972205371,
+   "auc_logit": 0.8257689088774981,
+   "pseudo_r2": 0.2511128583483805,
+   "variables": {
+    "JORNADA": {
+     "desc": "Tipo de jornada de trabajo actual",
+     "codigos": {
+      "1": "A tiempo parcial",
+      "2": "A tiempo completo"
+     },
+     "fuerza": 100.0,
+     "base": "JORNADA",
+     "fuerza_base": 100.0,
+     "posicion": 1
+    },
+    "SEXO": {
+     "desc": "Sexo",
+     "codigos": {
+      "1": "Hombre",
+      "2": "Mujer"
+     },
+     "fuerza": 20.033823150924025,
+     "base": "SEXO",
+     "fuerza_base": 20.033823150924025,
+     "posicion": 10
+    },
+    "RAMA": {
+     "desc": "Rama de conocimiento de la titulación",
+     "codigos": {
+      "1": "Artes y humanidades",
+      "2": "Ciencias",
+      "3": "Ciencias sociales y jurídicas",
+      "4": "Ingeniería y arquitectura",
+      "5": "Ciencias de la salud"
+     },
+     "fuerza": 8.863265483524772,
+     "base": "RAMA",
+     "fuerza_base": 8.863265483524772,
+     "posicion": 58
+    },
+    "TIC": {
+     "desc": "Capacidad para usar el ordenador u otros dispositivos informáticos",
+     "codigos": {
+      "1": "Básica",
+      "2": "Intermedia",
+      "3": "Avanzada",
+      "NSNC": "NS/NC"
+     },
+     "fuerza": 6.910392872530721,
+     "base": "TIC",
+     "fuerza_base": 6.910392872530721,
+     "posicion": 67
+    },
+    "EDAD_G": {
+     "desc": "Grupo de edad (a 31-dic-2019) (agrupado)",
+     "codigos": {
+      "J": "Menores de 30 años",
+      "M": "30 años o más"
+     },
+     "fuerza": 15.928823056137317,
+     "base": "EDAD",
+     "fuerza_base": 15.928823056137317,
+     "posicion": 32
+    }
+   }
+  }
+ }
+}

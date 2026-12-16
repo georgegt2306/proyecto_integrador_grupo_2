@@ -1,0 +1,28 @@
+name: eilu-sueldo
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: eilu
+      POSTGRES_PASSWORD: eilu          # solo desarrollo local: la base no se publica fuera de la red de Docker
+      POSTGRES_DB: eilu
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U eilu -d eilu"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+  web:
+    build: ./app
+    environment:
+      DATABASE_URL: postgresql://eilu:eilu@db:5432/eilu
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8080:8000"
+    restart: unless-stopped
+volumes:
+  pgdata:

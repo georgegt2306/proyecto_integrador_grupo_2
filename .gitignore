@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+datos_limpios/graduados.csv
+datos_limpios/masteres.csv
+*.pyc
